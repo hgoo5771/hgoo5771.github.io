@@ -1,128 +1,128 @@
 {
-  "summary": "밤사이 국내 경제는 11월 수출액이 반도체 호조에 힘입어 1,200억 달러를 돌파하며 사상 최대치를 경신하고, 코스피가 외국인 매수세와 증안펀드 기대감 등으로 4거래일 연속 상승세를 기록했다. 글로벌 시장에서는 미국 뉴욕증시가 월간 기준으로 부진한 흐름을 보인 가운데, 엔비디아와 관련된 미 의회 조사 및 중국 수출 규제 이슈가 이어졌고 원유 등 에너지 가격 변동성이 지속됐다. 또한 국내외 금융시장에서는 국고채 금리가 상승하고 인공지능(AI)과 반도체 인프라 투자가 활발히 논의되는 등 산업 전반의 구조적 변화가 나타났다.",
+  "summary": "밤사이 글로벌 시장에서는 엔비디아의 대중국 칩 유출 의혹과 관련된 미 의회의 청문회 및 조사 소식이 이어졌으며, 투자의 거장 워런 버핏의 별세에 각계의 추모와 유산에 대한 조명이 이어졌다. 국내에서는 내년도 예산안이 국회 본회의를 통과한 가운데, 코스피가 외국인 순매수에 힘입어 5거래일 연속 상승하며 강세를 보였다. 또한 금융·증권가에서는 기업 구조조정 및 M&A 관련 불공정거래 적발 소식과 함께 주요 금융지주 및 은행의 최고경영자 인선 뉴스가 전해졌다.",
   "items": [
     {
-      "category": "KOREA",
-      "title": "11월 수출 1천216억달러 사상 최대…반도체 비중 50% 넘겨",
-      "summary": "우리나라의 11월 수출액이 1,200억 달러를 돌파하며 사상 최대치를 경신했다. 반도체 선적 급증이 전체 수출 확대를 견인하며 반도체 비중이 50%를 넘어섰다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261201034353003",
-      "published": "2026-12-01T02:37:08+00:00"
-    },
-    {
-      "category": "KOREA",
-      "title": "코스피, 외국인 매수세에 1.2% 올라 4거래일째 상승",
-      "summary": "외국인의 지속적인 매수세에 힘입어 코스피가 1.2% 상승하며 4거래일 연속 오름세를 기록했다. 증시 상승세와 연동해 국고채 금리도 일제히 올랐다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261201144051008",
-      "published": "2026-12-01T07:02:38+00:00"
-    },
-    {
-      "category": "FINANCIAL MARKETS",
-      "title": "유진투자증권, 다올투자증권 3천억원에 경영권 인수",
-      "summary": "유진투자증권이 국내 30위권 증권사인 다올투자증권의 경영권을 3,000억원에 인수하기로 했다. 유진투자증권은 2년 내 합병을 추진할 계획이다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261201152151008",
-      "published": "2026-12-01T07:49:01+00:00"
-    },
-    {
-      "category": "FINANCIAL MARKETS",
-      "title": "한국·일본 100억달러 통화스와프 3년 연장",
-      "summary": "한국과 일본 통화당국이 100억 달러 규모의 통화스와프 계약을 3년 연장했다. 양국은 이를 통해 금융안전망을 더욱 강화하게 됐다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261201106300002",
-      "published": "2026-12-01T05:00:02+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "금융위, AI산업에 매년 10조원 이상 지원…금융권 망분리 완화",
-      "summary": "금융위원회가 국민성장펀드를 중심으로 인공지능(AI) 산업과 관련 인프라에 매년 10조원 이상의 자금을 지원하기로 했다. 아울러 금융권의 망분리 규제도 완화한다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261201145200002",
-      "published": "2026-12-01T07:00:00+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "건축비만 3조2천억원…포항에 대규모 AI 데이터센터 추진",
-      "summary": "경북 포항시가 네오AI클라우드, 포레스트자산운용, 우리은행 등 8개 기업과 함께 260MW 규모의 AI 데이터센터 건립을 추진한다. 총 건축비는 3조2천억원 규모다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261201171800053",
-      "published": "2026-12-01T08:40:55+00:00"
-    },
-    {
       "category": "GLOBAL ECONOMY",
-      "title": "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels",
-      "summary": "뉴욕증시의 S&P 500 지수가 3개월 연속 하락세를 기록하며 3월 이후 최악의 월간 성적을 냈다. AI 관련 투자 열기가 흔들리면서 시장이 전반적인 조정을 받았다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
-      "published": "2026-11-30T21:05:30+00:00"
-    },
-    {
-      "category": "GLOBAL ECONOMY",
-      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-      "summary": "미국 정부가 중국의 새로운 대외 투자 및 수출 통제 규칙이 기업들에게 높아진 리스크를 안겨준다고 경고했다. 이는 최근 강화된 중국의 자본 및 기술 유출 통제 조치에 따른 것이다.",
+      "title": "투자의 거장 워런 버핏, 96세로 별세",
+      "summary": "미국의 전설적인 투자자이자 버크셔 해서웨이의 수장인 워런 버핏이 96세를 일기로 별세했다. 빌 게이츠와 팀 쿡 등 글로벌 비즈니스 리더들의 추모가 이어진 가운데, 그가 남긴 투자 철학과 기부 십일조 등 경제·사회적 유산이 재조명되고 있다.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
-      "published": "2026-12-01T09:32:00+00:00"
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "published": "2026-12-02T01:10:27+00:00"
+    },
+    {
+      "category": "GLOBAL ECONOMY",
+      "title": "미 의회, 엔비디아 칩의 대중국 밀반출 의혹 관련 젠슨 황 및 임원 청문회 진행",
+      "summary": "미국 의회가 엔비디아와 젠슨 황 CEO를 상대로 수출 통제 법 위반 및 대중국 칩 유출 의혹에 대한 조사를 이어갔다. 의회에서는 엔비디아가 중국으로의 칩 밀반출과 관련해 경고 신호를 무시했다는 지적이 제기되었으며, 회사의 법률 고문 등이 의회에 출석해 질의를 받았다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+      "published": "2026-12-02T14:47:09+00:00"
+    },
+    {
+      "category": "GLOBAL ECONOMY",
+      "title": "미국 11월 민간 고용 7만 6천 건 증가, 시장 예상치 부합",
+      "summary": "미국 민간 기업들이 11월에 7만 6천 개의 일자리를 추가하며 시장 예상치에 부합하는 결과를 보였다. 이번 ADP 보고서는 노동부가 금요일 발표할 비농업 고용 보고서의 선행 지표 역할을 한다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "published": "2026-12-02T15:25:52+00:00"
+    },
+    {
+      "category": "GLOBAL ECONOMY",
+      "title": "호주 3분기 경제성장률 1.9% 기록하며 1년 만에 최저치",
+      "summary": "호주의 3분기 경제성장률이 1.9%에 그치며 예상치를 밑돌고 1년 만에 최저 수준으로 떨어졌다. 이로 인해 중앙은행이 인플레이션을 억제하기 위해 정책 긴행을 지속할지에 대한 부담이 커졌다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+      "published": "2026-12-02T08:28:24+00:00"
+    },
+    {
+      "category": "FINANCIAL MARKETS",
+      "title": "사상 최대 825조원 규모 내년도 예산안 국회 본회의 통과",
+      "summary": "내년도 예산안이 국회 심의를 거쳐 4조 1천억 원이 늘어난 825조 원 규모로 확정되어 본회의를 통과했다. 반도체 호황에 따른 추가 세수를 대비하기 위한 미래대응기금이 신설되는 등의 내용이 포함됐다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261202182600001",
+      "published": "2026-12-02T14:39:55+00:00"
+    },
+    {
+      "category": "FINANCIAL MARKETS",
+      "title": "코스피, 외국인 순매수에 힘입어 5거래일 연속 상승하며 5,300선 회복",
+      "summary": "코스피가 외국인 투자자들의 대규모 순매수 속에 1% 이상 오르며 5,300선을 회복했다. 삼성전자와 SK하이닉스 등 반도체 대형주들이 강세를 보이며 지수 상승을 견인했다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261202147300008",
+      "published": "2026-12-02T07:06:55+00:00"
+    },
+    {
+      "category": "FINANCIAL MARKETS",
+      "title": "미 국채 금리 및 유가 상승 여파로 국고채 금리 일제히 상승",
+      "summary": "간밤 미국 국채 금리와 국제유가가 큰 폭으로 오른 영향을 받아 국내 국고채 금리가 일제히 상승했다. 3년 만기 국고채 금리는 연 3.739%를 기록했다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261202156651008",
+      "published": "2026-12-02T07:48:16+00:00"
+    },
+    {
+      "category": "FINANCIAL MARKETS",
+      "title": "코스닥 상장사·PEF 임원 등 미공개 M&A 정보로 200억대 부당이득 획득 적발",
+      "summary": "코스닥 상장사 임원진과 사모펀드 운용사 임원 등이 미공개 인수합병(M&A) 정보를 이용해 200억 원대 부당이득을 챙긴 혐의로 적발됐다. 금융당국과 수사기관이 관련 불공정거래 행위에 대한 조사를 진행 중이다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261202082800002",
+      "published": "2026-12-02T02:00:00+00:00"
+    },
+    {
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "올해 3분기 글로벌 낸드플래시 매출 25% 증가, 키옥시아 3위 탈환",
+      "summary": "인공지능(AI) 서버용 저장장치 수요가 확대됨에 따라 올해 3분기 전 세계 낸드플래시 업체들의 매출이 전 분기 대비 25% 증가했다. 이 과정에서 일본의 키옥시아가 글로벌 매출 순위 3위를 탈환했다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261202163800003",
+      "published": "2026-12-02T08:14:03+00:00"
+    },
+    {
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "우버와 현대차, 라스베이거스에서 무인 택시 운행 개시",
+      "summary": "우버와 현대차가 미국 라스베이거스에서 자율주행 택시 운행을 시작했다. 겨울철 혹한이 없는 라스베이거스에서 자율주행 교통 서비스가 점차 상용화되고 있다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+      "published": "2026-12-02T13:00:06+00:00"
+    },
+    {
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "중국, 휴머노이드 로봇 및 핵심 기술 수출 통제 단행",
+      "summary": "중국 정부가 고성능 휴머노이드 로봇과 관련 핵심 기술에 대한 수출 통제 조치를 단행했다. 이는 자국 기술의 해외 유출을 막기 위한 최근 조치 중 하나다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "published": "2026-12-02T13:11:42+00:00"
     },
     {
       "category": "ENERGY & COMMODITIES",
-      "title": "U.S. crude oil posts biggest monthly loss since March 2020",
-      "summary": "미국산 원유 가격이 2020년 3월 이후 최대 월간 하락폭을 기록했다. 브렌트유와 WTI는 4개월 연속 월간 상승세를 마감하고 급락세를 보였다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-      "published": "2026-11-30T20:13:09+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-      "summary": "앤스로픽의 AI 기반 연구를 통해 미국 양자 후 암호화 표준 두 가지의 수학적 배경에 영향을 미치는 이론적인 양자 컴퓨팅 지름길이 발견됐다. 다만 회사는 이것이 즉각적인 위협은 되지 않는다고 밝혔다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
-      "published": "2026-12-01T08:30:14+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "Router Glitch Caused Nationwide Ground Stop, F.A.A. Contractor Says",
-      "summary": "미국 항공교통 통신 시스템을 유지하는 L3Harris Technologies는 지난달 13일 발생한 전국적인 항공 운항 중단 사태가 라우터 간의 비호환성 때문이라고 밝혔다.",
+      "title": "미국의 호르무즈 해협 해군 봉쇄 속 중국의 원유 수입량 증가",
+      "summary": "미국의 해군 봉쇄 조치에도 불구하고 호르무즈 해협을 통한 원유 수입이 이어지는 가운데, 중국의 원유 수입량이 전쟁 이전보다 늘어난 것으로 나타났다. 인도와 한국으로 향하는 유조선 흐름도 일부 회복세를 보였다.",
       "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html",
-      "published": "2026-12-01T09:14:53+00:00"
+      "url": "https://www.nytimes.com/2026/12/02/business/energy-environment/us-strait-of-hormuz-china.html",
+      "published": "2026-12-02T10:02:23+00:00"
     },
     {
-      "category": "GLOBAL ECONOMY",
-      "title": "Nvidia CEO Jensen Huang and company general counsel Tim Teter face Congress",
-      "summary": "엔비디아의 젠슨 황 CEO와 팀 테터 법률 총괄이 이번 주 하원 위원회에 출석해 녹화 인터뷰를 진행할 예정이다. 이번 청문회와 관련해 하원 정보위원회 지도부의 배제 문제를 두고 민주당의 비판이 제기되기도 했다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-      "published": "2026-11-30T22:34:10+00:00"
-    },
-    {
-      "category": "GLOBAL ECONOMY",
-      "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-      "summary": "이라크의 탈퇴 검토 보도 이후 사우디아라비아 에너지 장관은 오펙(OPEC)이 해체되지 않을 것이라고 밝혔다. 아랍에미리트가 지난 5월 탈퇴한 데 이어 회원국 이탈 우려가 제기된 바 있다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-      "published": "2026-11-30T19:55:38+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-      "summary": "아마존이 마이크로소프트의 Word, Excel, PowerPoint에 대응하는 AI 기반의 문서 작성 및 스프레드시트 대안 제품들을 발표했다. 이는 마이크로소프트의 Azure가 AWS를 추격하는 가운데 나온 조치다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-      "published": "2026-11-30T23:39:36+00:00"
-    },
-    {
-      "category": "FINANCIAL MARKETS",
-      "title": "상장사 합병가액, 시가 대신 공정가액으로…9일부터 시행",
-      "summary": "상장사 합병가액 산정기준이 기존 '시가'에서 '공정가액'으로 변경된다. 이에 따른 후속 조치로 자본시장법 시행령 개정안이 오는 9일부터 시행된다.",
+      "category": "ENERGY & COMMODITIES",
+      "title": "정유업계, 석유 최고가격제 협조하되 시장 기능 회복 강조",
+      "summary": "국내 정유업계가 정부의 석유 최고가격제 시행에 협조하겠다는 입장을 밝혔다. 다만 향후 시장 상황이 안정될 경우 가격 자율성 등 시장 기능을 조속히 회복해야 한다는 의견을 덧붙였다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261201115700002",
-      "published": "2026-12-01T05:00:38+00:00"
+      "url": "https://www.yna.co.kr/view/AKR20261202090200003",
+      "published": "2026-12-02T02:33:55+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "차기 하나은행장에 강성묵 하나금융지주 부회장 내정",
+      "summary": "차기 하나은행장 후보로 강성묵 하나금융지주 부회장 겸 하나증권 대표가 내정됐다. 주요 금융그룹의 계열사 수장 인선이 본격화되는 양상이다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261202181152002",
+      "published": "2026-12-02T10:49:41+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "BNK금융 이사회, 부산은행과 경남은행 통합 검토 추진 결의",
+      "summary": "BNK금융그룹 이사회가 산하 계열사인 부산은행과 경남은행의 통합(합병) 추진 논의를 공식 결의했다. 이에 대해 지역 정치권 등에서는 찬반 입장이 엇갈리며 논란이 일고 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261202176800051",
+      "published": "2026-12-02T09:24:11+00:00"
     }
   ],
-  "date": "2026-12-01",
-  "window_start": "2026-11-30T17:58:33.283218+00:00",
-  "window_end": "2026-12-01T09:58:33.283218+00:00"
+  "date": "2026-12-03",
+  "window_start": "2026-12-02T00:51:39.225108+00:00",
+  "window_end": "2026-12-02T16:51:39.225108+00:00"
 }
