@@ -1,128 +1,128 @@
 {
-  "summary": "지난밤 글로벌 시장에서는 AI 및 양자 컴퓨팅 발전에 따른 암호화 보안 우려로 비트코인이 급락하고 안전 자산인 금 가격이 상승했습니다. 엔비디아의 젠슨 황 CEO는 미국 의회 청문회에 출석해 AI 칩 밀수 및 중국 스파이 관련 의혹으로 강한 질의를 받았습니다. 국내 증시는 반도체 업종 강세에 힘입어 코스피 5,500선을 탈환했으며 원/달러 환율은 2년 2개월 만에 최저 수준으로 하락했습니다.",
+  "summary": "글로벌 시장에서는 AI 관련 암호 보안 우려로 비트코인이 급락하고 금 가격이 오르는 등 변동성이 확대되었습니다. 엔비디아 CEO의 미 상원 청문회 출석 및 테슬라·스페이스X 합병 논의 등 주요 기술기업 소식이 이어졌습니다. 국내 증시는 AI 우려 여파로 코스피와 코스닥이 5% 안팎 급락하며 사이드카가 발동했고 원/달러 환율은 장중 최저치를 기록했습니다. 반면 OECD는 반도체 호황과 내수 회복을 반영해 한국의 올해 경제성장률 전망을 3.8%로 상향 조정했습니다.",
   "items": [
     {
       "category": "TECHNOLOGY & INDUSTRY",
-      "title": "엔비디아 젠슨 황 CEO, 미 의회 청문회 출석 및 AI 칩 밀수·스파이 논란",
-      "summary": "젠슨 황 엔비디아 CEO가 미국 의회 청문회에 출석해 AI 칩의 중국 밀수 의혹 및 국가 안보 관련 질의를 받았습니다. 황 CEO는 중국 정보기관 자산으로 의심받는 인물과의 관계 및 보안 승인 미신고 사실에 대해 증언했습니다. 엔비디아 측은 청문회 제출 발언을 통해 회사와 황 CEO가 어떠한 법도 위반하지 않았다고 강조했습니다.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T20:11:57+00:00"
+      "title": "젠슨 황 엔비디아 CEO, 미 상원 청문회서 AI 칩 밀반출 및 안보 이슈 질의 받아",
+      "summary": "엔비디아 젠슨 황 CEO가 미 상원 청문회에 출석해 양당 의원들로부터 강도 높은 질의를 받았습니다. 의원들은 AI 칩의 중국 밀반출 정황 및 국가 안보 관련 이슈를 집중 추궁했습니다. 엔비디아 측은 청문회가 회사의 국가 안보 공헌 의지를 확인해 준 자리였다고 밝혔습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+      "published": "2026-12-03T22:08:09+00:00"
+    },
+    {
+      "category": "GLOBAL ECONOMY",
+      "title": "트럼프, 연준 회의 앞두고 워시와 경제·노동시장 통화 진행",
+      "summary": "도널드 트럼프 전 대통령은 연방준비제도 회의를 앞두고 케빈 워시와 전화 통화를 했다고 말했습니다. 두 사람은 통화에서 미국 경제 및 노동 시장 전반에 대해 논의했습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "published": "2026-12-03T22:50:01+00:00"
     },
     {
       "category": "FINANCIAL MARKETS",
-      "title": "양자 보안 우려로 비트코인 11%대 급락",
-      "summary": "양자 컴퓨팅과 AI의 발전이 기존 암호화 체계를 위협할 수 있다는 우려가 제기되면서 비트코인 가격이 11% 넘게 급락했습니다. 정보기관과 주요 빅테크 기업들이 차세대 암호화 기술 도입 필요성을 경고한 점이 시장 불안을 키웠습니다. 이로 인해 비트코인은 장중 5만2천 달러 대까지 하락했습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261203193600002",
-      "published": "2026-12-03T11:45:20+00:00"
-    },
-    {
-      "category": "FINANCIAL MARKETS",
-      "title": "암호화 보안 우려 속 금 가격 약 3% 상승",
-      "summary": "암호화 시스템의 보안 위험 경고로 비트코인이 하락세를 보인 가운데 금 가격은 상승세를 나타냈습니다. 투자자들이 보안 위험 및 시장 불안 속에서 안전 자산으로 몰리면서 금 가격은 약 3% 급등했습니다.",
+      "title": "AI 암호 해독 불안감에 비트코인 급락 및 금 가격 상승",
+      "summary": "AI와 양자컴퓨터가 기존 암호 체계를 위협할 수 있다는 경고에 비트코인 가격이 급락했습니다. 시장 내 안전 자산 선호 심리로 인해 금 가격은 3% 가까이 급등했습니다.",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
       "published": "2026-12-03T20:04:53+00:00"
     },
     {
       "category": "TECHNOLOGY & INDUSTRY",
-      "title": "빅테크 기업, AI 위협 대응해 차세대 양자 암호 기술 도입 촉구",
-      "summary": "미 국가안보국(NSA)의 경고와 최신 암호학 연구 결과 발표 이후 주요 기술 기업들이 차세대 암호화 체계로의 전환을 촉구했습니다. 기업들은 양자 컴퓨터 및 AI 기술 발전에 대응해 더 강력한 암호화 보안을 도입해야 한다고 강조했습니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
-      "published": "2026-12-03T15:00:11+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "테슬라와 스페이스X, 크리스마스 전 합병 발표 추진",
-      "summary": "테슬라와 스페이스X가 합병을 위한 논의를 진행하고 있으며 성탄절 전까지 합병에 합의하는 것을 목표로 하고 있습니다. 양사는 현재 치열한 협상을 이어가고 있는 것으로 전해졌습니다.",
+      "title": "테슬라·스페이스X 합병 논의 추진 소식 속 이사회 공식 입장 발표",
+      "summary": "테슬라와 스페이스X가 크리스마스 전까지 합병에 합의하는 것을 목표로 협상 중이라는 보도가 나왔습니다. 그러나 로빈 덴홀름 테슬라 이사회 의장은 주주총회에서 스페이스X와 거래 조건에 합의하지 않았다고 밝혔습니다.",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
       "published": "2026-12-03T19:55:57+00:00"
     },
     {
-      "category": "ENERGY & COMMODITIES",
-      "title": "트럼프, 에너지 프로젝트 인허가 단축 법안(BAAJA) 서명",
-      "summary": "트럼프 대통령이 에너지 프로젝트 추진 속도를 높이고 환경 검토를 간소화하는 초당적 법안(BAAJA)에 서명했습니다. 이 법안은 공화당이 주도하는 의회에서 민주당 의원들의 상당한 지지를 받아 통과되었습니다.",
+      "category": "FINANCIAL MARKETS",
+      "title": "앤트로픽, 신규 상장 패스트트랙 규정 적용받아 나스닥 100 지수 편입",
+      "summary": "AI 기업 앤트로픽이 신규 상장 기업 대상 신속 편입 절차에 따라 12월 나스닥 100 지수에 합류합니다. 앤트로픽은 지난 11월 역대 최대 규모의 상장을 마쳤습니다.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-      "published": "2026-12-03T20:59:41+00:00"
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+      "published": "2026-12-04T01:49:17+00:00"
+    },
+    {
+      "category": "GLOBAL ECONOMY",
+      "title": "미국 11월 비농업 고용 8만 6천 명 증가 예상",
+      "summary": "발표를 앞둔 미국의 11월 비농업 부문 고용이 8만 6천 명 늘어날 것으로 예상되었습니다. 이는 10월의 16만 5천 명 증가에 비해 증가 폭이 축소된 수준입니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+      "published": "2026-12-03T21:28:10+00:00"
     },
     {
       "category": "TECHNOLOGY & INDUSTRY",
-      "title": "아마존, 블루오리진과 위성 로켓 발사 120회 계약 체결",
-      "summary": "아마존이 제프 베이조스의 블루오리진과 120회의 위성 발사 계약을 추가로 맺었습니다. 블루오리진은 지난 5월 폭발 사고 이후 뉴글렌 로켓의 운항 재개를 추진 중이며, 아마존은 이미 24회의 발사 권한을 확보한 바 있습니다.",
+      "title": "아마존, 블루오리진과 로켓 발사 120회 추가 계약 체결",
+      "summary": "아마존이 발사체 부족 상황 속에서 블루오리진과 120회의 위성 발사 계약을 체결했습니다. 이번 계약은 블루오리진이 뉴글렌 로켓의 운항 재개를 추진하는 과정에서 이뤄졌습니다.",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
       "published": "2026-12-03T20:55:47+00:00"
     },
     {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "마이크로소프트, 6만 명 대상 희망퇴직 신청 마감 임박",
-      "summary": "마이크로소프트가 직원 6만 명을 대상으로 진행하는 희망퇴직 신청 마감일이 가까워지며 미국 기업계의 주목을 받고 있습니다. AI 도입으로 인력 구조 재편이 이루어짐에 따라 기업들의 희망퇴직 제공이 더욱 자주 나타나고 있습니다.",
+      "category": "FINANCIAL MARKETS",
+      "title": "무디스, 실적 회복 지연 및 현금 흐름 악화로 나이키 신용등급 하향",
+      "summary": "신용평가사 무디스가 나이키의 선순위 무보증 신용등급을 A2에서 A3로 내리고 등급 전망을 '음성적'으로 유지했습니다. 턴어라운드 지연과 중화권 시장에서의 부진, 현금 흐름 압박이 하향 원인으로 꼽혔습니다.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
-      "published": "2026-12-03T16:44:25+00:00"
-    },
-    {
-      "category": "KOREA",
-      "title": "코스피, 삼성전자·SK하이닉스 강세로 5,500선 탈환",
-      "summary": "코스피가 6거래일 연속 상승하며 3.2% 오른 5,500선으로 마감했습니다. 삼성전자와 SK하이닉스가 2~3%대 오름세를 보이며 증시 상승을 이끌었습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261203147000008",
-      "published": "2026-12-03T06:35:57+00:00"
-    },
-    {
-      "category": "KOREA",
-      "title": "S&P, 반도체 호황으로 한국 올해 성장률 3.7% 전망",
-      "summary": "국제신용평가사 S&P글로벌레이팅스는 반도체 산업 호황으로 세수가 늘고 명목 GDP가 확대됨에 따라 한국의 올해 성장률을 3.7%, 내년 성장률을 3.0%로 전망했습니다. JP모건 또한 AI 투자 확대 혜택을 반영해 한국의 장기 성장률 전망치를 2.1%에서 2.4%로 상향 조정했습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261203148100008",
-      "published": "2026-12-03T06:54:17+00:00"
-    },
-    {
-      "category": "KOREA",
-      "title": "차기 신한은행장에 김정남 신한펀드파트너스 대표 내정",
-      "summary": "신한금융지주가 차기 신한은행장으로 김정남 신한펀드파트너스 사장을 내정했습니다. 기존 정상혁 신한은행장은 신한투자증권 미래사업총괄대표로 자리를 옮깁니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261203167451002",
-      "published": "2026-12-03T08:24:33+00:00"
-    },
-    {
-      "category": "KOREA",
-      "title": "SK하이닉스, 미국 빅테크 전담 조직 신설해 맞춤형 AI 메모리 공략",
-      "summary": "SK하이닉스가 엔비디아, 마이크로소프트, 아마존 등 미국 주요 빅테크 기업을 전담하는 조직을 미국 현지에 신설했습니다. 이를 통해 맞춤형 AI 메모리 공급 및 고객사별 공략을 강화할 계획입니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261203119451003",
-      "published": "2026-12-03T06:14:19+00:00"
-    },
-    {
-      "category": "KOREA",
-      "title": "원/달러 환율, 장중 1,320원 밑으로 하락하며 2년 2개월 만에 최저",
-      "summary": "원/달러 환율이 장중 한때 1,318원대까지 떨어지며 2년 2개월 만에 최저 수준을 기록했습니다. 종가 기준으로 원/달러 환율은 전일 대비 4.9원 내린 1,321.3원에 거래를 마쳤습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261203150700002",
-      "published": "2026-12-03T06:53:18+00:00"
+      "url": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
+      "published": "2026-12-04T02:48:30+00:00"
     },
     {
       "category": "GLOBAL ECONOMY",
-      "title": "후티 반군 공격으로 사우디아라비아 경제 위축",
-      "summary": "사우디아라비아가 분쟁 가속화로 인한 경제적 위협과 불확실성에 직면했습니다. 후티 반군이 석유 및 금융 시설을 타격함에 따라 사우디의 경제 성장이 위축되고 에너지 다각화 계획이 차질을 겪고 있습니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
-      "published": "2026-12-03T19:53:31+00:00"
+      "title": "인도 중앙은행, 인플레이션 위험 대응 위해 기준금리 50bp 인상",
+      "summary": "인도 중앙은행이 소매 물가 상승 위험에 대응하기 위해 기준금리를 예상보다 큰 50베이시스포인트 인상했습니다. 인도의 10월 소매 인플레이션은 6.09%를 기록했습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "published": "2026-12-04T06:03:37+00:00"
     },
     {
-      "category": "GLOBAL ECONOMY",
-      "title": "유럽연합, 메타에 AI 금융 사기 광고 방지 조치 명령",
-      "summary": "유럽연합(EU) 당국이 인스타그램과 페이스북에서 생성형 AI로 제작된 기만적 광고와 금융 사기를 제대로 차단하지 못했다며 메타에 이용자 보호 조치를 집행하도록 명령했습니다. EU 관계자들은 메타가 AI 기반 허위 광고 위험 대응에 미흡하다고 밝혔습니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
-      "published": "2026-12-03T19:11:33+00:00"
+      "category": "ENERGY & COMMODITIES",
+      "title": "인도네시아, 2천억 달러 규모 신규 희토류 매장량 발견",
+      "summary": "프라보워 수비안토 인도네시아 대통령이 자국 내에서 2천억 달러 이상의 신규 희토류 매장량을 확인했다고 밝혔습니다. 인도네시아는 이를 바탕으로 광물 자원 개발을 더욱 확대할 방침입니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+      "published": "2026-12-04T06:50:38+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "코스피·코스닥 AI 우려 악재에 급락하며 매도 사이드카 발동",
+      "summary": "AI 산업 관련 우려로 반도체 대형주가 낙폭을 키우며 코스피가 5% 급락 마감했습니다. 코스닥과 코스피 시장 모두 장중 급락세로 인해 프로그램 매도호가 일시효력정지(사이드카)가 발동되었습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204106451008",
+      "published": "2026-12-04T05:56:47+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "OECD, 한국 올해 경제성장률 전망 3.8%로 상향",
+      "summary": "OECD가 반도체 호황과 내수 회복을 반영해 올해 한국 경제성장률 전망치를 3.8%로 올렸습니다. 내년 성장률 전망치 역시 기존보다 높은 3.1%로 조정되었습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204130700002",
+      "published": "2026-12-04T10:00:01+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "3분기 국내 산업대출 34조 1천억 원 증가하며 3년 만에 최대 폭 기록",
+      "summary": "올해 3분기 국내 산업대출이 생산적 금융 확대 및 기업 자금 수요로 인해 34조 1천억 원 증가했습니다.이는 분기 기준 3년 만에 가장 큰 폭의 증가 규모입니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204068500002",
+      "published": "2026-12-04T03:00:02+00:00"
+    },
+    {
+      "category": "FINANCIAL MARKETS",
+      "title": "원/달러 환율 장중 1,314원대 기록하며 2년 2개월 만에 최저치",
+      "summary": "원/달러 환율이 장 중 한때 1,314원대까지 하락하며 2년 2개월 만에 가장 낮은 수준을 기록했습니다. 경상수지 흑자 흐름 속 원화 강세 양상이 나타나고 있습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204127400002",
+      "published": "2026-12-04T07:08:35+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "현대건설, 5조 5천억 원 규모 압구정3구역 재건축 도급계약 체결",
+      "summary": "현대건설이 서울 압구정3구역 재건축 조합과 5조 5천억 원 규모의 공사 계약을 체결했습니다. 이는 역대 최대 규모의 단일 재건축 도급 계약입니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204104900003",
+      "published": "2026-12-04T05:19:48+00:00"
     }
   ],
   "date": "2026-12-04",
-  "window_start": "2026-12-03T05:02:10.895015+00:00",
-  "window_end": "2026-12-03T21:02:10.895015+00:00"
+  "window_start": "2026-12-03T18:41:28.440518+00:00",
+  "window_end": "2026-12-04T10:41:28.440518+00:00"
 }
