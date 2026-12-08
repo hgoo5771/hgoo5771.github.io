@@ -1,128 +1,128 @@
 {
-  "summary": "밤사이 글로벌 시장에서는 미 연준의 12월 기준금리 인상 가능성이 대두된 가운데, 비트코인이 AI 및 양자 컴퓨터 암호 해독 우려와 ETF 유출 영향으로 급락세를 보였습니다. 산업계에서는 테슬라와 스페이스X의 합병 협상이 기업 가치 이견으로 중단되었고, 메르세데스-벤츠 노사는 공장 유지를 위해 무급 연장 근무에 합의했습니다. 국내에서는 정부가 내년 세출예산의 75%를 상반기에 배정하고 대미 전략투자에 76억 달러 추가 송금을 검토하는 한편, KDI는 AI 인프라 투자 중심의 경기 확장과 소비 회복세 약화를 진단했습니다.",
+  "summary": "밤사이 글로벌 시장에서는 엔비디아의 AI 칩 중국 유출 기소와 마이크로소프트의 규제 촉구 등 AI 기술 및 안보 이슈가 부각되었습니다. 금융시장에서는 미국 연준의 금리 인상 전망과 401(k) 퇴직연금의 대체투자 허용, 이란 관련 지중해·걸프만 지정학적 리스크가 경제적 영향으로 이어졌습니다. 국내에서는 반도체 호황에 힘입은 명목 GDP 성장과 정부의 기업투자 지원책이 발표된 반면, 금융권 해킹 피해 및 내수 양극화에 따른 한국은행의 긴축 유지 기조가 함께 다뤄졌습니다.",
   "items": [
     {
       "category": "TECHNOLOGY & INDUSTRY",
-      "title": "엔비디아, 젠슨 황 CEO 사건 관련 내부 통제 약점 발표로 주가 하락",
-      "summary": "엔비디아는 젠슨 황 CEO와 관련된 사건 조사 여파로 재무 보고 내부 통제에 중대한 약점이 발견되었다고 발표했습니다. 이로 인해 정기 재무 보고서 제출이 지연되면서 엔비디아 주가가 추가 하락세를 나타냈습니다.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T21:16:30+00:00"
+      "title": "삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수",
+      "summary": "삼성전자가 미국 데이터센터 냉각 및 공조 설비업체 모덱서스 솔루션스를 19조원에 인수하기로 결정했습니다. 이를 통해 첨단 데이터센터 공조 및 냉각 시장 진출을 본격화할 계획입니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261209022700003",
+      "published": "2026-12-08T23:03:31+00:00"
     },
     {
       "category": "TECHNOLOGY & INDUSTRY",
-      "title": "스페이스X와 테슬라, 기업 가치 이견으로 합병 협상 종료",
-      "summary": "스페이스X와 테슬라의 특별위원회가 기업 가치 산정을 포함한 조건 합의에 실패함에 따라 합병 협상을 최종 종료했습니다. 두 회사의 합병이 무산되면서 일론 머스크의 사업체 통합 계획도 중단되었습니다.",
+      "title": "중국인 CEO, 엔비디아 반도체 기술 중국 우회 유출 혐의로 기소",
+      "summary": "뉴욕 남부지검은 엔비디아의 GPU를 중국으로 우회 유출한 혐의로 중국인 CEO를 기소했습니다. 이는 엔비디아 첨단 반도체 우회 수출과 관련해 알려진 첫 형사 고발 사례입니다.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-      "published": "2026-12-07T21:44:32+00:00"
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "published": "2026-12-08T22:38:45+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "정부, AI·반도체·배터리 등 16.4조원 규모 기업투자 지원",
+      "summary": "정부가 인공지능(AI) 데이터센터 입주 규제를 완화하고 반도체 생산시설의 공업용수 공급을 지원합니다. 이를 통해 총 16조4천억원 규모의 기업 투자 프로젝트 가동을 도울 예정입니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261208183300002",
+      "published": "2026-12-08T23:00:04+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "3분기 한국 명목 GDP 29.7% 증가…반도체 호황으로 47년 만에 최고",
+      "summary": "올해 3분기 우리나라의 명목 국내총생산(GDP) 증가율이 전년 동기 대비 29.7%를 기록했습니다. 이는 반도체 수출 호황에 힘입은 결과로 47년 만에 가장 높은 수치입니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261209019500002",
+      "published": "2026-12-08T23:00:02+00:00"
     },
     {
       "category": "FINANCIAL MARKETS",
-      "title": "비트코인 3년 만에 최저치 급락…바이낸스 150억 달러 자금 이동",
-      "summary": "비트코인이 AI 및 양자 컴퓨터 관련 보안 우려와 사상 최대 규모의 ETF 유출로 인해 3년 만에 최저치 수준으로 급락했습니다. 가상자산 거래소 바이낸스는 구형 주소에 대한 보안 우려가 높아짐에 따라 150억 달러 상당의 비트코인을 신규 지갑으로 이동시켰습니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
-      "published": "2026-12-08T02:14:58+00:00"
+      "title": "미 노동부, 401(k) 퇴직연금 내 사모펀드·가상자산 투자 허용 규칙 확정",
+      "summary": "미국 노동부가 직장인 퇴직연금(401k)에 사모 신용 및 가상자산 등 대체 자산을 포함할 수 있도록 하는 최종 규칙을 발령했습니다. 법적 리스크를 줄여 퇴직연금 운용사들의 고위험 대체자산 도입을 촉진할 것으로 보입니다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
+      "published": "2026-12-08T22:13:36+00:00"
     },
     {
-      "category": "FINANCIAL MARKETS",
-      "title": "미 연준, 12월 회의서 기준금리 0.25%p 인상할 듯",
-      "summary": "미국 연방준비제도가 12월 정례회의에서 기준금리를 0.25%포인트 인상할 것으로 널리 예상되고 있습니다. 전문가들은 금리 인상 결정 자체보다 인상 이후 이어질 연준의 향후 정책 행보가 더 까다로운 과제가 될 것으로 보고 있습니다.",
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "마이크로소프트 사장, AI 통제 상실 경고하며 정부 안전 규제 촉구",
+      "summary": "마이크로소프트의 브래드 스미스 사장은 인공지능이 통제 범위를 벗어나고 있다며 의회에 안전 규제 법안을 요청했습니다. 그는 파괴적인 사고가 발생하기 전에 정부 차원의 보호 조치가 필요하다고 강조했습니다.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-      "published": "2026-12-07T18:39:32+00:00"
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "published": "2026-12-08T17:13:26+00:00"
+    },
+    {
+      "category": "ENERGY & COMMODITIES",
+      "title": "카타르 LNG 운반선 공격받아 걸프만 에너지 공급 우려 재확산",
+      "summary": "카타르는 자국 LNG 운반선 공격의 배후로 이란을 지목하고 비난했습니다. 이번 사건으로 페르시아만 일대의 액화천연가스 수송 리스크가 다시 고조되고 있습니다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
+      "published": "2026-12-08T17:06:06+00:00"
+    },
+    {
+      "category": "ENERGY & COMMODITIES",
+      "title": "원자재 중개사 트라피구라, 이란 전쟁 특수로 80억 달러 배당",
+      "summary": "스위스 원자재 거래 기업 트라피구라가 총 80억 5천만 달러 규모의 배당을 발표했습니다. 배당금 대부분은 이란 관련 전쟁 여파로 유가 변동성이 커지며 이익을 낸 고위 트레이더와 임원들에게 지급됩니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+      "published": "2026-12-08T15:27:32+00:00"
     },
     {
       "category": "GLOBAL ECONOMY",
-      "title": "중국 11월 수입 증가율 5년 만에 최고…수출 성장세는 둔화",
-      "summary": "중국의 11월 수출 증가율이 예상보다 크게 둔화한 반면 수입은 2021년 5월 이후 가장 빠른 속도로 증가했습니다. 수입 성장률은 2개월 연속으로 수출 성장률을 앞지른 것으로 집계되었습니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-      "published": "2026-12-08T04:22:53+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "메르세데스-벤츠 직원, 독일 공장 유지 위해 무급 추가 근무 합의",
-      "summary": "메르세데스-벤츠 노동자들이 독일 내 공장을 지속해서 운영하기 위한 잠정 합의안에 따라 주당 2.5시간을 무수당으로 더 일하는 데 동의했습니다. 자동차 제조사의 국내 공장 유지 및 비용 절감을 목표로 한 결정입니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
-      "published": "2026-12-07T15:55:38+00:00"
-    },
-    {
-      "category": "GLOBAL ECONOMY",
-      "title": "호주 중앙은행, 기준금리 18년 만에 최고 수준서 동결",
-      "summary": "호주 중앙은행이 5회 연속 이어온 금리 인상을 멈추고 기준금리를 18년 만에 가장 높은 수준으로 동결했습니다. 정책 당국자들은 지속되는 인플레이션과 경기 둔화 위험을 함께 고려해 이 같은 결정을 내렸습니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
-      "published": "2026-12-08T04:08:35+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "뉴욕타임스, 스페이스X AI 부문에 저작권 침해 소송 제기",
-      "summary": "뉴욕타임스가 생성형 AI 모델 개발 및 배포 과정에서 자사의 뉴스 기사를 무단 사용했다며 스페이스X의 AI 부문을 상대로 저작권 침해 소송을 제기했습니다. 이는 뉴욕타임스가 AI 기업을 상대로 이어온 법적 대응의 연장선입니다.",
+      "title": "10월 미국 무역수지 적자 폭 확대…AI 칩 수입 급증 원인",
+      "summary": "미국의 10월 무역수지 적자가 지속적인 상승세를 이어갔습니다. 데이터센터 증설 붐으로 인한 고가의 AI 반도체 수입 증가가 무역 적자 확대를 이끌었습니다.",
       "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
-      "published": "2026-12-08T06:32:20+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "뉴욕타임스, 영화 리뷰 플랫폼 레터박스 3억 3천만 달러에 인수",
-      "summary": "뉴욕타임스 컴퍼니가 영화 중심의 소셜 플랫폼인 레터박스를 3억 3천만 달러에 인수한다고 발표했습니다. 거래 인수 절차는 2027년 초에 최종 완료될 예정입니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
-      "published": "2026-12-07T17:15:51+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "메타, AI 데이터센터 프로젝트에 대한 비밀유지계약 폐지",
-      "summary": "메타가 아마존과 마이크로소프트에 이어 AI 데이터센터 프로젝트에 적용하던 비밀유지계약(NDA)을 폐지하기로 했습니다. 이번 결정은 AI 컴퓨팅 시설 단지 건설에 대한 반발에 대응하기 위해 추진되었습니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
-      "published": "2026-12-08T01:06:58+00:00"
+      "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+      "published": "2026-12-08T14:35:43+00:00"
     },
     {
       "category": "KOREA",
-      "title": "정부, 대미 전략투자 1호 사업에 연내 76억 달러 추가 송금 검토",
-      "summary": "정부가 대미 전략투자 1호 사업인 미국 텍사스주 엔시날 가스복합화력발전소 건설에 연내 76억 달러를 추가 송금하는 방안을 검토 중입니다. 송금이 이뤄지면 해당 프로젝트에 대한 총 송금액은 100억 달러에 도달하게 됩니다.",
+      "title": "카드사 해킹으로 80만건 정보 유출…국내 금융권 보안 비상",
+      "summary": "현대카드에서 가맹점주 개인정보 약 80만건이 외부로 유출되는 등 카드사까지 해킹에 노출되었습니다. 금융당국의 점검에도 불구하고 은행, 증권, 보험에 이어 전방위적인 보안 경고등이 켜졌습니다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208140600002",
-      "published": "2026-12-08T07:00:00+00:00"
+      "url": "https://www.yna.co.kr/view/AKR20261208185400002",
+      "published": "2026-12-08T11:59:38+00:00"
     },
     {
       "category": "KOREA",
-      "title": "KDI \"AI 인프라 중심 경기 확장 지속…소비 회복세는 약화\"",
-      "summary": "한국개발연구원(KDI)은 한국 경제가 AI 인프라 투자를 바탕으로 경기 확장 국면을 유지하고 있다고 판단했습니다. 그러나 민간 소비 회복세는 다소 약화된 모습을 보이고 있다고 진단했습니다.",
+      "title": "한국은행 총재, 'K자형' 내수 양극화 속 긴축 기조 유지 시사",
+      "summary": "신현송 한국은행 총재는 반도체 호황에도 불구하고 가계와 내수로 온기가 퍼지지 않는 K자형 성장이 뚜렷하다고 밝혔습니다. 이에 따라 당분간 통화 긴축 정책을 유지할 뜻을 밝혔습니다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208073300002",
-      "published": "2026-12-08T03:00:07+00:00"
-    },
-    {
-      "category": "KOREA",
-      "title": "정의선 현대차 회장, 국회의장에 전기차 국내생산 세액공제 감사 전달",
-      "summary": "정의선 현대차그룹 회장은 전기차 국내생산 세액공제 법안 통과와 관련해 국회와 정부의 지원에 감사를 표했습니다. 세액공제 지원을 기반으로 고객의 전기차 구매 부담을 경감하는 방안을 모색하겠다고 말했습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208112151001",
-      "published": "2026-12-08T06:33:51+00:00"
+      "url": "https://www.yna.co.kr/view/AKR20261208186300002",
+      "published": "2026-12-08T11:47:22+00:00"
     },
     {
       "category": "FINANCIAL MARKETS",
-      "title": "나스닥 23시간 거래 첫날 국내 주요 증권사 주간거래 대금 20% 증가",
-      "summary": "미국 나스닥의 거래 시간이 23시간으로 확대된 첫날 국내 주요 증권사 3곳의 미국 주식 주간거래 대금이 20%가량 증가했습니다. 거래 시간 개편에 따라 국내 주간 거래 수요가 늘어난 것으로 풀이됩니다.",
+      "title": "JP모건, 내년 코스피 전망치 7,200으로 전격 하향 조정",
+      "summary": "JP모건이 내년 코스피 기본 시나리오 전망치를 기존 12,500에서 7,200으로 대폭 낮췄습니다. 시장 내 변동성 확대와 부담감이 하향 조정의 주된 요인으로 꼽혔습니다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208127100008",
-      "published": "2026-12-08T06:50:28+00:00"
+      "url": "https://www.yna.co.kr/view/AKR20261208180200008",
+      "published": "2026-12-08T10:10:07+00:00"
     },
     {
-      "category": "KOREA",
-      "title": "정부, 내년 세출예산 850조원 중 75% 상반기 조기 배정",
-      "summary": "정부가 850조원에 달하는 내년도 세출예산 중 75%에 해당하는 637조 2천억원을 상반기에 조기 배정했습니다. 이는 상반기 경기 대응 및 경제 활력 제고를 지원하기 위해 결정되었습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208078000002",
-      "published": "2026-12-08T03:40:49+00:00"
+      "category": "FINANCIAL MARKETS",
+      "title": "Fed 설문조사, 12월 기준금리 인상 후 내년 봄 추가 인상 가능성 제시",
+      "summary": "연준 관련 설문조사 응답자 다수는 현재 미국 내 인플레이션 우려가 에너지 부문 외에도 광범위하게 적용되고 있다고 답했습니다. 시장에서는 12월 인상에 이어 내년 봄에 추가 금리 인상이 이뤄질 수 있다고 전망했습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+      "published": "2026-12-08T14:32:57+00:00"
+    },
+    {
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "룰루레몬, 매출 감소 속에 신발 사업 철수 및 감원 발표",
+      "summary": "룰루레몬이 실적 감소세를 보고하고 신발 카테고리 사업에서 완전 철수하겠다고 발표했습니다. 이 결정에 따라 해당 사업 부문 소속 직원들에 대한 감원이 진행됩니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+      "published": "2026-12-08T22:40:47+00:00"
+    },
+    {
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "아마존, 텍사스 오스틴에서 4족 보행 배송 로봇 테스트 진행",
+      "summary": "아마존이 오스틴 지역에서 4족 보행 배송 로봇의 실전 테스트를 진행하고 있습니다. 해당 로봇은 배송 기사를 보조해 화물 정리 동안 물품을 전달하는 역할을 맡습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+      "published": "2026-12-08T19:33:16+00:00"
     }
   ],
-  "date": "2026-12-08",
-  "window_start": "2026-12-07T15:09:30.570804+00:00",
-  "window_end": "2026-12-08T07:09:30.570804+00:00"
+  "date": "2026-12-09",
+  "window_start": "2026-12-08T07:15:28.933522+00:00",
+  "window_end": "2026-12-08T23:15:28.933522+00:00"
 }
