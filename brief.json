@@ -1,128 +1,128 @@
 {
-  "summary": "밤사이 미국 11월 소비자물가지수(CPI)가 연 3.7%를 기록한 가운데, 물가 불안과 연준의 고금리 유지 우려로 뉴욕증시 S&P 500 지수가 급락했습니다. 엔비디아는 AI 칩 밀수 의혹 및 의회 조사 여파로 젠슨 황 CEO의 연봉을 1달러로 삭감했으며 주가가 하락세를 나타냈습니다. 한편 미 연준은 은행 자본 규제 완화안을 확정했고 미 노동부는 퇴직연금 401(k) 자산에 가상화폐 등 고위험 자산 투자를 허용하기로 했습니다. 국내 시장에서는 AMRO가 한국의 내년 성장률 전망치를 4.0%로 상향 조정한 반면, 전자금융업체 해킹으로 60억원이 탈취되는 사고가 발생했습니다.",
+  "summary": "밤사이 뉴욕증시는 인플레이션 우려와 인공지능(AI) 인프라 투자 부채 및 자금 조달 우려가 부각되면서 급락세를 보였다. 이 여파로 국내 증시를 비롯한 아시아 증시도 동반 급락하며 코스피가 5% 넘게 하락하는 등 '검은 금요일'을 맞았다. 한편, 미국과 이스라엘의 정치적 변화로 이란과의 전쟁 완화 기대감이 커지면서 국제유가는 큰 폭으로 하락했다.",
   "items": [
     {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "엔비디아 젠슨 황 CEO, 연봉 1달러로 삭감 및 미 의회 비공개 청문회 출석",
-      "summary": "엔비디아의 AI 칩이 중국으로 밀반출되었다는 의혹이 제기되면서 젠슨 황 CEO가 미 의회 비공개 청문회에 출석해 조사를 받았습니다. 엔비디아는 젠슨 황 CEO의 연간 기본급을 1달러로 줄이기로 합의했으며 잠재적 벌금 가능성 등 경영 위험 요인을 공시했습니다. 조사와 불확실성 여파로 엔비디아 주가는 하락세를 나타냈습니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-      "published": "2026-12-10T22:53:34+00:00"
-    },
-    {
       "category": "GLOBAL ECONOMY",
-      "title": "미국 11월 CPI 연 3.7% 기록…휘발유 가격 하락에도 물가 상승 압력 지속",
-      "summary": "미국의 11월 소비자물가지수(CPI) 상승률이 전년 동기 대비 3.7%를 기록했습니다. 휘발유 가격 하락으로 전월 대비 전체 물가는 0.1% 떨어졌으나 식품과 전력 등 생필품 가격은 상승했습니다. 물가 우려와 금리 상승 전망이 이어지면서 뉴욕증시 S&P 500 지수는 거의 3% 급락했습니다.",
+      "title": "미국·이스라엘 정치적 변화에 이란 전쟁 완화 기대감…유가 4% 하락",
+      "summary": "미국과 이스라엘의 정치적 변화로 이란과의 분쟁이 완화될 것이라는 기대감이 커졌다. 이에 따라 금요일 국제유가는 큰 폭으로 하락했다.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-      "published": "2026-12-10T22:57:36+00:00"
+      "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "published": "2026-12-11T10:43:59+00:00"
     },
     {
       "category": "FINANCIAL MARKETS",
-      "title": "미 연준, 인플레이션 대응 위해 고금리 유지…트럼프 압박 지속",
-      "summary": "미 연준은 인플레이션을 잡기 위해 고금리 기조를 유지하겠다는 뜻을 명확히 했습니다. 도널드 트럼프 미국 대통령은 세계 최저 수준의 금리를 원하며 케빈 워시 연준 의장에 대해 불만을 나타내면서도 지지 입장을 유지했습니다.",
+      "title": "뉴욕증시, 인플레이션 우려와 AI 부채 부담에 급락",
+      "summary": "뉴욕증시가 인플레이션 우려와 인공지능 인프라 투자 관련 부채 우려가 겹치며 급락했다. S&P 500은 약 3% 하락하며 최근 몇 주 사이 최대 일일 하락폭을 기록했다.",
       "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html",
-      "published": "2026-12-10T17:27:47+00:00"
+      "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+      "published": "2026-12-10T22:11:47+00:00"
     },
     {
-      "category": "FINANCIAL MARKETS",
-      "title": "미 연준, 은행 자본 규제 완화안 최종 확정",
-      "summary": "연방준비제도가 대형 은행의 자본 규제 요구 사항을 완화하는 개정안을 최종 승인했습니다. 은행 업계는 이번 완화 조치로 대출이 늘어날 것으로 기대하는 반면, 비판론자들은 자본 완충력이 감소해 금융 시스템 위험이 높아질 수 있다고 지적했습니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html",
-      "published": "2026-12-10T17:44:48+00:00"
+      "category": "KOREA",
+      "title": "미국발 AI 부채 우려 및 증시 여파에 코스피 5%대 급락 '검은 금요일'",
+      "summary": "간밤 뉴욕증시 급락 여파로 11일 코스피 지수가 5% 넘게 급락하며 5,000대까지 밀려났다. 삼성전자와 SK하이닉스 등 주요 대형주들도 큰 폭으로 하락했다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211125000008",
+      "published": "2026-12-11T06:35:36+00:00"
     },
     {
-      "category": "GLOBAL ECONOMY",
-      "title": "미국 11월 재정적자, 부채 조달 부담으로 전년 대비 28% 증가",
-      "summary": "부채 조달 비용 부담이 커지면서 미국의 11월 재정적자가 전년 동기 대비 28% 증가했습니다. 이로써 미국은 이번 회계연도가 시작된 지 2개월 만에 5,000억 달러가 넘는 재정적자를 기록하게 됐습니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-      "published": "2026-12-10T19:51:51+00:00"
-    },
-    {
-      "category": "FINANCIAL MARKETS",
-      "title": "미 노동부, 퇴직연금 401(k)에 가상화폐·사모펀드 투자 허용 규칙 확정",
-      "summary": "미국 노동부가 직장 퇴직연금인 401(k) 투자 항목에 사모펀드와 가상화폐 등 대체 자산을 포함할 수 있도록 허용하는 규칙을 최종 확정했습니다. 이에 따라 연금 운용사들은 연금 가입자에게 고위험 자산 투자 선택지를 제공할 수 있게 됐습니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
-      "published": "2026-12-10T18:57:10+00:00"
+      "category": "KOREA",
+      "title": "한국투자금융지주, 카디프생명 인수 계약 체결…생명보험업 진출",
+      "summary": "한국투자금융지주가 카디프생명 인수 계약을 체결하며 생명보험업에 본격 진출한다. 관련 기업들의 채권 발행과 인수 작업도 활발히 진행되고 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211109652008",
+      "published": "2026-12-11T10:38:26+00:00"
     },
     {
       "category": "TECHNOLOGY & INDUSTRY",
-      "title": "미 하원, 중국산 자동차 미국 내 판매 금지 법안 가결",
-      "summary": "미국 하원이 중국산 자동차의 미국 내 판매를 금지하는 보호무역주의 법안을 가결하여 상원으로 안건을 넘겼습니다. 비판론자들은 이 법안이 미국 완성차 업체들의 글로벌 경쟁력을 저해할 수 있다고 경고하고 있습니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-      "published": "2026-12-10T09:40:33+00:00"
+      "title": "닛산, 미국 내 공장 두 곳에 총 14억 달러 투자…하이브리드 SUV·트럭 생산",
+      "summary": "닛산이 미국 테네시와 미시시피의 공장에 각각 7억 달러씩 총 14억 달러를 투자한다. 해당 자금은 새로운 하이브리드 SUV와 트럭 생산을 위한 시설 확충에 쓰인다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+      "published": "2026-12-11T09:00:01+00:00"
     },
     {
       "category": "TECHNOLOGY & INDUSTRY",
-      "title": "스카이댄스, 제임스 카메론의 라이트스톰과 독점 파트너십 체결",
-      "summary": "스카이댄스가 제임스 카메론 감독의 제작사 라이트스톰 엔터테인먼트와 독점 파트너십을 체결했습니다. 카메론 감독은 스카이댄스에서 영화 및 TV 프로젝트를 제작하고 대형 극장용 영화 2편을 연출할 예정입니다.",
+      "title": "제임스 카메론 감독, 스카이댄스와 독점 파트너십 체결",
+      "summary": "영화감독 제임스 카메론이 스카이댄스와 독점 파트너십을 맺었다. 카메론은 영화 및 TV 작품을 집극·제작하며 두 편의 대형 극장용 대작을 직접 연출할 예정이다.",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
       "published": "2026-12-10T20:48:22+00:00"
     },
     {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "혼다, 전기차 투자 부진 속에 CEO 전격 교체",
-      "summary": "혼다가 전기차 사업 투자 실적 부진에 대응해 경영진 쇄신 차원에서 신임 CEO를 엔지니어 출신으로 교체하기로 했습니다. 다만 분석가들은 물러나는 전임 CEO가 비공식적으로 여전히 영향력을 행사할 수 있다고 지적했습니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/10/business/honda-new-ceo.html",
-      "published": "2026-12-10T13:44:24+00:00"
+      "category": "KOREA",
+      "title": "우리은행, 연말까지 중도상환수수료 면제 및 주담대 금리 인하",
+      "summary": "우리은행이 연말까지 가계대출 중도상환수수료를 전액 면제하기로 했다. 이와 함께 주택담보대출과 전세자금대출 금리도 순차적으로 인하한다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211129951002",
+      "published": "2026-12-11T08:15:36+00:00"
     },
     {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "미국 주 정부 실업수당 시스템, 사이버 공격으로 서비스 차질",
-      "summary": "미국 여러 주의 실업수당 웹사이트가 사이버 공격을 받아 접속 차질 및 시스템 중단 사태가 발생했습니다. 이에 미 연방 정부는 해당 사이버 공격 사건에 대한 공식 조사에 착수했습니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
-      "published": "2026-12-10T19:37:28+00:00"
+      "category": "KOREA",
+      "title": "12월 초순 수출 377억 달러 기록…반도체 수출 급증으로 역대 최대",
+      "summary": "반도체 수출이 크게 늘어나면서 12월 초순 수출액과 무역흑자가 역대 최대 기록을 경신했다. 관세청은 수출입 안전관리 우수업체들이 큰 경제적 효과를 거두고 있다고 밝혔다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211047051002",
+      "published": "2026-12-11T01:03:44+00:00"
+    },
+    {
+      "category": "ENERGY & COMMODITIES",
+      "title": "국제에너지기구(IEA), 탱커 공격 및 리스크로 2027년 글로벌 석유 공급 전망치 하향",
+      "summary": "국제에너지기구(IEA)가 안보 위협과 OPEC+의 생산 목표 부재를 이유로 2027년 글로벌 석유 공급 전망치를 하루 130만 바렐 낮췄다. 이에 따라 석유 수급 회복에 대한 기대감이 줄어들었다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+      "published": "2026-12-11T10:32:28+00:00"
     },
     {
       "category": "FINANCIAL MARKETS",
-      "title": "나스닥·Cboe, 토큰화 증권 도입 가속화",
-      "summary": "나스닥과 Cboe가 주식 및 ETF의 토큰화 증권 발행 추진 계획을 빠르게 진행하고 있습니다. 나스닥은 2027년 2분기에 토큰화 증권 거래 플랫폼 출시를 목표로 하고 있습니다.",
+      "title": "나스닥과 Cboe, 토큰화된 증권 도입 추진…2027년 2분기 목표",
+      "summary": "나스닥과 Cboe가 주식 및 ETF를 대상으로 한 발행사 주도 토큰화 계획을 추진하고 있다. 나스닥은 2027년 2분기 관련 거래소 출범을 목표로 하고 있다.",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
       "published": "2026-12-10T20:59:16+00:00"
     },
     {
       "category": "KOREA",
-      "title": "AMRO, 한국 내년 성장률 전망치 4.0%로 상향 조정",
-      "summary": "아시아역내금융안정기구(AMRO)가 AI 붐에 따른 반도체 수출 급증을 근거로 한국의 올해 성장률을 3.9%, 내년 성장률을 4.0%로 각각 상향 조정했습니다. AMRO는 반도체 수요 강세가 유지되면서 한국 경제의 성장 흐름이 이어질 것으로 전망했습니다.",
+      "title": "한국예탁결제원·현대카드, 해킹 공격으로 고객 정보 유출 확인돼 금융당국 현장 점검",
+      "summary": "한국예탁결제원과 현대카드가 최근 외부 해킹 공격으로 인해 주주 및 고객의 개인정보가 유출된 것으로 확인됐다. 금융당국은 이에 따라 즉각적인 현장 점검에 나섰다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210126351002",
-      "published": "2026-12-10T07:33:55+00:00"
+      "url": "https://www.yna.co.kr/view/AKR20261211126700002",
+      "published": "2026-12-11T06:42:57+00:00"
+    },
+    {
+      "category": "GLOBAL ECONOMY",
+      "title": "미국 11월 예산 적자, 채무 상환 부담으로 전년 대비 28% 증가",
+      "summary": "미국의 11월 예산 적자가 확대되면서 회계연도 시작 두 달 만에 적자 규모가 5천억 달러를 넘어섰다. 이는 채무 상환 부담이 주요 원인으로 작용했다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+      "published": "2026-12-10T19:51:51+00:00"
+    },
+    {
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "미 하원 정보위, 엔비디아 CEO 젠슨 황 비공개 청문회 진행",
+      "summary": "미 하원 정보위원회는 엔비디아의 젠슨 황 CEO를 상대로 비공개 청문회를 열었다. 의원들은 청문회 증언 내용에 대해 부정적인 반응을 보였다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "published": "2026-12-10T22:53:34+00:00"
+    },
+    {
+      "category": "FINANCIAL MARKETS",
+      "title": "미국 노동부, 401(k) 퇴직연금에 사모신용·가상자산 등 고위험 투자 허용 규칙 확정",
+      "summary": "미국 노동부가 직장인 퇴직연금인 401(k) 플랜 관리자들이 사모신용, 암호화폐 등 대체 투자를 포트폴리오에 포함할 수 있도록 허용하는 최종 규칙을 확정했다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
+      "published": "2026-12-10T18:57:10+00:00"
     },
     {
       "category": "KOREA",
-      "title": "DL케미칼, 여천NCC 주식 1조1천742억원에 추가 취득해 지분율 50% 확보",
-      "summary": "DL의 자회사 DL케미칼이 석유화학제품 제조업체 여천NCC의 주식 6,213만여 주를 약 1조1,742억원에 추가 취득했습니다. 이번 추가 취득으로 DL케미칼의 여천NCC 지분율은 50%가 되었습니다.",
+      "title": "㈜두산, 태국에 하이엔드 동박적층판(CCL) 공장 착공",
+      "summary": "㈜두산이 태국에서 하이엔드 동박적층판(CCL) 공장의 첫 삽을 뜨며 글로벌 생산 체계 구축에 돌입했다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210184200008",
-      "published": "2026-12-10T12:36:51+00:00"
-    },
-    {
-      "category": "KOREA",
-      "title": "전자금융·온투업체 해킹으로 60억원 탈취…금융당국 계좌동결 추진",
-      "summary": "최근 석 달간 전자금융업체 및 온라인투자연계금융업체에서 총 47건의 해킹 침해사고가 발생해 60억원이 탈취된 것으로 파악됐습니다. 금융당국은 자금 피해 확산을 막기 위해 해킹 발생 시 즉시 계좌를 동결하는 조치를 추진하기로 했습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210120051002",
-      "published": "2026-12-10T08:20:49+00:00"
-    },
-    {
-      "category": "KOREA",
-      "title": "한화갤러리아, 파이브가이즈 국내 운영사 경영권 350억원에 매각",
-      "summary": "한화갤러리아가 미국 햄버거 브랜드 파이브가이즈의 국내 운영사인 에프지코리아 경영권을 국내 사모펀드에 350억원에 매각했습니다. 경영권 매각 이후에도 한화갤러리아는 에프지코리아 지분 9%를 유지합니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210168900030",
-      "published": "2026-12-10T08:02:41+00:00"
+      "url": "https://www.yna.co.kr/view/AKR20261211117400003",
+      "published": "2026-12-11T06:11:28+00:00"
     }
   ],
   "date": "2026-12-11",
-  "window_start": "2026-12-10T07:08:07.885400+00:00",
-  "window_end": "2026-12-10T23:08:07.885400+00:00"
+  "window_start": "2026-12-10T18:56:34.302934+00:00",
+  "window_end": "2026-12-11T10:56:34.302934+00:00"
 }
