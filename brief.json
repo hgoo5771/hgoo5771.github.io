@@ -1,128 +1,128 @@
 {
-  "summary": "밤사이 글로벌 시장에서는 빅테크 기업의 시스템 장애와 지정학적 리스크, 무역 협상 동향이 주요 관심사로 부각되었습니다. 마이크로소프트와 메타 등의 서비스 장애로 글로벌 항공 운항과 주요 앱 이용에 차질이 생겼으며, 희토류 공급 차질은 첨단 반도체 생산의 위험 요소로 지목되었습니다. 미국과 이란 간의 갈등이 이어지는 가운데 인도와 미국의 무역 협상은 타결에 임박한 것으로 나타났습니다. 국내 시장에서는 저가 매수세 유입으로 증시가 반등하고 환율이 하락한 가운데, 정부의 부동산감독원 신설 및 무역 금융 지원 정책이 발표되었습니다.",
+  "summary": "밤사이 글로벌 시장에서는 G20 정상회의를 앞두고 미·중 간 무역 마찰과 희토류 수급 불확실성에 따른 긴장감이 커졌습니다. 산업 및 기술 분야에서는 BP의 36억 달러 규모 북해 사업 매각, 클라우드 및 SNS 서비스 장애, AI 데이터센터 기업들의 자금 조달 리스크가 주요 이슈로 떠올랐습니다. 국내 시장에서는 국제유가 급락에 따른 수입물가 하락, 한국은행의 13년 만의 실물 금 매입, 금융권 해킹 대응을 위한 전담국 신설 추진 등 주요 지표와 정책 소식이 이어졌습니다.",
   "items": [
     {
       "category": "ENERGY & COMMODITIES",
-      "title": "BP, 60년 만에 북해 생산 종료 위한 36억 달러 계약 체결",
-      "summary": "BP가 60년 넘게 이어온 북해 생산을 마무리하기 위해 36억 달러 규모의 계약에 합의했습니다. 이번 거래는 투자자들이 이란 전쟁 불로소득의 투자 계획을 확인할 전략 발표일을 앞두고 이루어졌습니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
-      "published": "2026-12-14T09:17:30+00:00"
+      "title": "BP, 36억 달러에 북해 사업 매각 합의하며 60년 만에 철수",
+      "summary": "영국 에너지 기업 BP가 60년 동안 참여해 온 북해 석유 및 가스 사업에서 철수하기 위해 36억 달러 규모의 계약에 합의했습니다. BP는 이번 조치로 사업을 간소화하고 운영을 집약할 계획입니다. 이번 매각은 영국의 에너지 전략과 석유 및 가스 산업의 미래에 대한 논쟁을 촉발할 것으로 예상됩니다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
+      "published": "2026-12-14T14:02:51+00:00"
+    },
+    {
+      "category": "GLOBAL ECONOMY",
+      "title": "G20 정상회의 앞두고 미·중 무역 마찰 및 관세 우려 고조",
+      "summary": "마이애미에서 열리는 G20 정상회의를 앞두고 무역 전쟁, AI 위험 등 글로벌 경제 현안이 주요 의제로 떠올랐습니다. 특히 미국 트럼프 대통령이 중국, 캐나다, EU에 추가 관세를 부과할 수 있다는 우려로 국가 간 경제적 긴장이 고조되고 있습니다. 트럼프 대통령과 시진핑 국가주석의 만남이 예정되어 있으나 백악관도 기대감을 낮추고 있는 상황입니다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+      "published": "2026-12-14T19:18:48+00:00"
     },
     {
       "category": "ENERGY & COMMODITIES",
-      "title": "희토류 부족, 트럼프·시진핑 정상회담 주요 변수로 부상",
-      "summary": "일부 금속 가격이 중국 가격의 100배 이상으로 치솟았으며, 공급 차질은 엔비디아의 첨단 칩 생산을 위협할 수 있습니다. 희토류 부족 사태는 트럼프 대통령과 시진핑 주석의 회담에서 주요 위험 요인으로 작용하고 있습니다.",
+      "title": "희토류 부족 문제, 미·중 정상회담의 주요 변수로 부상",
+      "summary": "일부 희토류 금속 가격이 중국 가격의 100배 이상으로 폭등하면서 공급 차질 우려가 커지고 있습니다. 이러한 희토류 공급 문제는 엔비디아의 첨단 칩 생산을 위협할 수 있는 요소로 지적됩니다. 이에 따라 마이애미 G20 회의에서 예정된 트럼프 대통령과 시진핑 주석 간 회담의 중요성이 높아졌습니다.",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-      "published": "2026-12-14T03:06:06+00:00"
-    },
-    {
-      "category": "GLOBAL ECONOMY",
-      "title": "트럼프, 이란에 대한 공세 전환 가능성 언급",
-      "summary": "트럼프 대통령은 미국이 이란에 대해 공세로 전환할 수 있음을 언급했습니다. 이번 발언은 10개월째에 접어든 전쟁의 다음 단계를 연례 미 국방 법안 논쟁의 중심에 놓았습니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
-      "published": "2026-12-14T04:25:20+00:00"
+      "published": "2026-12-14T15:25:22+00:00"
     },
     {
       "category": "FINANCIAL MARKETS",
-      "title": "분석가 \"엔비디아, 반도체주 바닥 다지기 위해 실적 전망 하향해야\"",
-      "summary": "분석가들은 동종 업체들이 실적 전망치를 낮추는 가운데 엔비디아도 가이던스를 축소해야 한다고 조언했습니다. 엔비디아가 2027년 매출 성장률 전망을 기존 75%에서 55%~60%로 하향 조정하면 투자자 기대를 재설정하는 데 도움이 될 수 있다는 설명입니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
-      "published": "2026-12-14T06:49:05+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "마이크로소프트 글로벌 장애로 인도 항공사 수백 편 취소",
-      "summary": "마이크로소프트의 글로벌 서비스 장애로 인해 인도의 최대 항공사인 인디고의 운항이 차질을 빚었습니다. 이로 인해 수백 편의 항공편이 취소되었습니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
-      "published": "2026-12-14T08:57:27+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "보잉, 미·베트남 무역협정 앞두고 최대 20대 항공기 수주",
-      "summary": "선 푸꾸옥 항공이 최대 20대의 보잉 777-9 제트기를 주문했습니다. 이번 수주는 미국과 베트남 간 무역 협정 서명을 앞두고 발표되었습니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
-      "published": "2026-12-14T03:13:05+00:00"
+      "title": "트럼프 측, 주택담보대출 사기 의혹 관련 리사 쿡 연준 이사 비공개 청문회 실시",
+      "summary": "트럼프 대통령 측 비서관들이 리사 쿡 연방준비제도(Fed) 이사에 대한 조사를 진행 중입니다. 입증되지 않은 주택담보대출 사기 혐의를 이유로 트럼프 대통령이 해임을 시도해 온 가운데, 쿡 이사는 비공개 청문회 조사를 받게 됩니다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+      "published": "2026-12-14T17:38:50+00:00"
     },
     {
       "category": "GLOBAL ECONOMY",
-      "title": "트럼프, 인도·미국 무역협정 임박 언급",
-      "summary": "모디 총리가 캐나다 및 EU와의 무역 협상을 성사시킨 가운데 트럼프 대통령은 인도와 미국의 무역 협정이 매우 가까워졌다고 밝혔습니다. 이러한 성과는 미국과의 최종 협정 타결을 앞두고 모디 총리의 입지를 강화했습니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
-      "published": "2026-12-14T06:27:40+00:00"
+      "title": "유럽중앙은행, 새 유로화 지폐에 새와 강 디자인 적용 예정",
+      "summary": "2002년 처음 유통되기 시작한 유로화 지폐의 차세대 디자인이 새로 개편됩니다. 새 유로화 지폐에는 새와 강의 모습이 포함될 예정입니다. 이 새로운 지폐들은 2030년대부터 실제로 유통될 예정입니다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html",
+      "published": "2026-12-14T21:25:55+00:00"
     },
     {
       "category": "TECHNOLOGY & INDUSTRY",
-      "title": "메타 서비스 장애로 인스타그램·페이스북·왓츠앱 차질",
-      "summary": "메타의 장애로 인해 인스타그램, 페이스북, 왓츠앱 이용에 차질이 발생했습니다. 왓츠앱으로 이미지를 전송할 수 없었으며 인스타그램 프로필이 신규 사용자 화면으로 전환되는 현상이 나타났습니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-      "published": "2026-12-14T06:41:02+00:00"
+      "title": "트럼프 미디어, 핵융합 기업 TAE 테크놀로지와 합병 승인",
+      "summary": "트럼프 미디어 주주들이 핵융합 전문 기업인 TAE 테크놀로지와의 합병을 승인했습니다. 이번 합병 결정은 트루스 소셜의 모회사인 트럼프 미디어가 재정적 어려움을 겪고 있는 시점에 이루어졌습니다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
+      "published": "2026-12-14T22:29:21+00:00"
     },
     {
       "category": "TECHNOLOGY & INDUSTRY",
-      "title": "마이크로소프트 사장, 대중 신뢰 부족이 AI 혁신 저해 우려",
-      "summary": "브래드 스미스 마이크로소프트 사장은 미국 의회에 AI 안전 조치를 신속히 마련할 것을 촉구했습니다. 스미스 사장은 안전 리스크가 대중의 신뢰를 무너뜨리고 혁신을 저해할 수 있다고 경고했습니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
-      "published": "2026-12-14T07:36:31+00:00"
+      "title": "마이크로소프트 클라우드 및 메타 주요 서비스 일시 장애 발생",
+      "summary": "마이크로소프트의 클라우드 서비스인 아주르(Azure)에서 장애가 발생했으나 대부분 복구되었으며, 회사 측은 보안 침해로 인한 것은 아니라고 밝혔습니다. 한편 메타의 인스타그램, 페이스북, 와츠앱 등 주요 서비스도 일시적으로 중단되었다가 복구되었습니다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+      "published": "2026-12-14T11:40:20+00:00"
+    },
+    {
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "GM과 포드, 배터리 비용 절감 통해 중국 추격에 박차",
+      "summary": "미국 자동차 제조업체 GM과 포드가 저렴한 배터리를 제작해 전 세계 전기차 전환 흐름에서 살아남기 위해 경쟁하고 있습니다. 그러나 두 기업은 배터리 공급망에서 여전히 중국 업체들에 의존하고 있는 실정입니다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
+      "published": "2026-12-14T15:49:50+00:00"
+    },
+    {
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "AI 데이터센터 인프라 신생기업들, 자금 조달 리스크 직면",
+      "summary": "'니오클라우드'로 불리는 신생 AI 데이터센터 인프라 기업들이 자금 조달에 대한 우려가 커지면서 위기에 직면하고 있습니다. 이들 기업의 금융 조달 위험성에 대한 지적이 지속적으로 제기되는 상황입니다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+      "published": "2026-12-14T16:04:09+00:00"
+    },
+    {
+      "category": "FINANCIAL MARKETS",
+      "title": "투자회사 AJ 벨, 사이버 공격 의심 정황에 보안 조치 착수",
+      "summary": "영국의 투자 회사 AJ 벨이 보안 사고를 감지했다고 발표했습니다. 회사는 보안 사건 확인 후 영향을 받은 고객들에게 관련 내용을 안내하고 연락을 취하고 있습니다.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T17:52:09+00:00"
     },
     {
       "category": "KOREA",
-      "title": "이재명 대통령, 한국 주식 매수 적기 가능성 언급",
-      "summary": "이재명 대통령은 CNBC와의 인터뷰에서 지금이 한국 주식을 매수하기에 가장 저렴한 시기일 수 있다고 언급했습니다. 이 대통령은 국내 증시 및 '코리아 디스카운트' 해소 방안에 대해 논의했습니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
-      "published": "2026-12-13T23:00:01+00:00"
+      "title": "금감원, 금융권 해킹 및 AI 공격 대응 전담국 신설 추진",
+      "summary": "금융감독원이 잇따르는 금융권 해킹 사고와 인공지능(AI)을 활용한 해킹 공격에 대응하기 위해 연말 조직개편을 추진합니다. 이에 따라 해킹 대응을 전담할 보안 전담국이 신설될 예정입니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214120800002",
+      "published": "2026-12-14T21:13:01+00:00"
     },
     {
       "category": "KOREA",
-      "title": "한국은행, 국내 생산 금 350㎏ 첫 매입",
-      "summary": "한국은행은 국내에서 생산된 금 350㎏을 처음으로 매입했다고 밝혔습니다. 한국은행의 실물 금 매입은 13년 만에 이루어진 것입니다.",
+      "title": "11월 수입물가 국제유가 급락 영향으로 4.1% 하락…두 달 연속 내림세",
+      "summary": "지난달 국제유가가 18% 가까이 급락하면서 수입물가지수가 전월 대비 4.1% 하락하며 두 달 연속 내림세를 보였습니다. 수출물가지수 역시 한 달 만에 하락세로 전환되었습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214166200002",
+      "published": "2026-12-14T21:00:01+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "한국은행, 13년 만에 실물 금 매입…국내산 금 350㎏ 첫 매입",
+      "summary": "한국은행이 국내에서 생산된 실물 금 350㎏을 매입했다고 14일 밝혔습니다. 한국은행이 실물 금 매입에 나선 것은 13년 만이며, 국내산 금을 매입한 것은 이번이 처음입니다.",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261214158900002",
       "published": "2026-12-14T09:10:08+00:00"
     },
     {
-      "category": "FINANCIAL MARKETS",
-      "title": "코스피·코스닥 저가매수에 반등…환율은 하락 마감",
-      "summary": "코스피가 전 거래일 급락을 딛고 저가 매수세에 힘입어 1.3% 오른 5,130선에서 마감했고 코스닥은 3.7% 상승했습니다. 원/달러 환율은 미국 기술주 반등과 연말 달러 매도 물량의 영향으로 하락해 1,322.3원에 거래를 마쳤습니다.",
+      "category": "KOREA",
+      "title": "정부, 개인주주 공개매수 및 주식매수청구권 양도세 완화 추진",
+      "summary": "개인주주가 공개매수에 참여하거나 기업 합병 등에 반대하여 주식매수청구권을 행사할 때 발생하는 세금 부담을 줄이는 방안이 추진됩니다. 정부는 양도소득세와 증권거래세 부담을 절감해 줄 방침입니다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214135200008",
-      "published": "2026-12-14T07:09:41+00:00"
+      "url": "https://www.yna.co.kr/view/AKR20261214162400002",
+      "published": "2026-12-14T20:57:00+00:00"
     },
     {
       "category": "KOREA",
-      "title": "청와대, 부동산 불법행위 전담 부동산감독원 조속 설치 추진",
-      "summary": "청와대는 부동산 불법행위를 전담할 부동산감독원을 조속히 설치하겠다고 밝혔습니다. 정부는 형사처벌과 세금 추징, 과징금 부과 등을 총동원해 집값 띄우기와 부정청약 등을 직접 조사·수사할 방침입니다.",
+      "title": "국내 주요 기업 3곳 중 1곳, 영업 자금만으로 경영재원 마련 어려워",
+      "summary": "국내 주요 기업 3곳 중 1곳은 올해 영업활동을 통해 창출한 자금만으로는 경영에 필요한 재원을 충당하기 어려운 상태인 것으로 나타났습니다. 기업들의 영업 활동 자금 충당 능력 악화가 확인되고 있습니다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214080100001",
-      "published": "2026-12-14T02:47:20+00:00"
-    },
-    {
-      "category": "KOREA",
-      "title": "경제6단체, 법정 정년연장 입법 중단 촉구",
-      "summary": "경제계는 더불어민주당이 추진하는 법정 정년연장 입법에 우려를 나타내며 중단을 촉구했습니다. 경제6단체는 정년연장이 청년 일자리를 빼앗고 노동시장의 이중구조를 악화시킬 것이라고 주장했습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214074100003",
-      "published": "2026-12-14T05:40:00+00:00"
-    },
-    {
-      "category": "KOREA",
-      "title": "한국무역보험공사, 중소·중견기업에 9조 원 규모 금융지원",
-      "summary": "한국무역보험공사가 산업통상자원부, 금융위원회 및 10개 기금 출연 은행과 협력하여 업무협약을 체결했습니다. 이를 통해 중소·중견기업을 위한 총 9조 원 규모의 금융지원 기반이 마련되었습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214160500003",
-      "published": "2026-12-14T08:58:00+00:00"
+      "url": "https://www.yna.co.kr/view/AKR20261214137800003",
+      "published": "2026-12-14T21:00:10+00:00"
     }
   ],
-  "date": "2026-12-14",
-  "window_start": "2026-12-13T17:33:38.061479+00:00",
-  "window_end": "2026-12-14T09:33:38.061479+00:00"
+  "date": "2026-12-15",
+  "window_start": "2026-12-14T07:18:48.224360+00:00",
+  "window_end": "2026-12-14T23:18:48.224360+00:00"
 }
