@@ -1,128 +1,128 @@
 {
-  "summary": "밤사이 글로벌 시장에서는 G20 정상회의를 앞두고 미·중 간 무역 마찰과 희토류 수급 불확실성에 따른 긴장감이 커졌습니다. 산업 및 기술 분야에서는 BP의 36억 달러 규모 북해 사업 매각, 클라우드 및 SNS 서비스 장애, AI 데이터센터 기업들의 자금 조달 리스크가 주요 이슈로 떠올랐습니다. 국내 시장에서는 국제유가 급락에 따른 수입물가 하락, 한국은행의 13년 만의 실물 금 매입, 금융권 해킹 대응을 위한 전담국 신설 추진 등 주요 지표와 정책 소식이 이어졌습니다.",
+  "summary": "밤사이 미 연방준비제도 관계자의 추가 금리 인상 발언과 미국 11월 근원 도매물가 상승으로 통화정책에 대한 경계감이 유지됐습니다. 테슬라의 자율주행 EU 승인과 오라클의 견조한 실적 발표, 에어버스의 미국 생산 라인 확대 등 글로벌 산업계 소식도 이어졌습니다. 국내 시장에서는 11월 취업자 수 증가 폭이 5개월 만에 최소치를 기록하고 코스피가 하락세를 보인 가운데, HD현대일렉트릭의 대규모 전력 인프라 투자와 기업들의 법인세 납부액 급증 소식이 전해졌습니다.",
   "items": [
     {
-      "category": "ENERGY & COMMODITIES",
-      "title": "BP, 36억 달러에 북해 사업 매각 합의하며 60년 만에 철수",
-      "summary": "영국 에너지 기업 BP가 60년 동안 참여해 온 북해 석유 및 가스 사업에서 철수하기 위해 36억 달러 규모의 계약에 합의했습니다. BP는 이번 조치로 사업을 간소화하고 운영을 집약할 계획입니다. 이번 매각은 영국의 에너지 전략과 석유 및 가스 산업의 미래에 대한 논쟁을 촉발할 것으로 예상됩니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
-      "published": "2026-12-14T14:02:51+00:00"
+      "category": "KOREA",
+      "title": "한국 11월 취업자 수 9만4천명 증가…5개월 만에 최소 폭 기록",
+      "summary": "지난 11월 한국의 취업자 수 증가 폭이 9만4천명에 그치며 10만명을 밑돌았습니다. 이는 5개월 만에 가장 낮아진 수준으로 내수와 청년 고용 시장 한파의 영향을 받았습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261216020751002",
+      "published": "2026-12-15T23:01:31+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "국내 500대 기업 3분기 누적 법인세 71조원…전년비 2.3배",
+      "summary": "올해 3분기까지 국내 500대 기업이 납부한 법인세 총액이 71조원으로 집계됐습니다. 이는 지난해 같은 기간과 비교해 2.3배 늘어난 수준입니다. 삼성전자와 SK하이닉스 두 기업의 법인세 납부액이 41조원을 차지했습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261215153600003",
+      "published": "2026-12-15T21:03:00+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "HD현대일렉트릭, 5,919억원 규모 전력 인프라 시설 투자 결정",
+      "summary": "HD현대일렉트릭이 글로벌 AI 데이터센터 확대로 인한 전력 인프라 수요 폭증에 대응하기 위해 약 6천억원 규모의 투자를 집행합니다. 회사는 5,919억원을 투입해 관련 생산 능력을 확대할 계획입니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261215160100003",
+      "published": "2026-12-15T08:11:44+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "SK하이닉스 자사주 매입 종료 임박 속에 코스피 5,000선 하락세",
+      "summary": "코스피 지수가 2.4% 내린 5,010에 마감하며 장중 최저치를 기록하는 등 변동성이 커졌습니다. SK하이닉스의 20조원 규모 자사주 매입 종료 시점이 다가오면서 증시 수급에 대한 악영향 우려가 반영됐습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261215074651008",
+      "published": "2026-12-15T07:26:34+00:00"
     },
     {
       "category": "GLOBAL ECONOMY",
-      "title": "G20 정상회의 앞두고 미·중 무역 마찰 및 관세 우려 고조",
-      "summary": "마이애미에서 열리는 G20 정상회의를 앞두고 무역 전쟁, AI 위험 등 글로벌 경제 현안이 주요 의제로 떠올랐습니다. 특히 미국 트럼프 대통령이 중국, 캐나다, EU에 추가 관세를 부과할 수 있다는 우려로 국가 간 경제적 긴장이 고조되고 있습니다. 트럼프 대통령과 시진핑 국가주석의 만남이 예정되어 있으나 백악관도 기대감을 낮추고 있는 상황입니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
-      "published": "2026-12-14T19:18:48+00:00"
+      "title": "미국 11월 도매물가 0.1% 하락…근원 물가는 0.4% 상승",
+      "summary": "지난 11월 미국의 도매물가가 전월 대비 0.1% 하락했습니다. 다만 식료품과 에너지를 제외한 근원 도매물가는 0.4% 상승한 것으로 나타났습니다. 기저의 물가 압력이 일부 유지되고 있습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+      "published": "2026-12-15T15:45:12+00:00"
+    },
+    {
+      "category": "FINANCIAL MARKETS",
+      "title": "존 윌리엄스 뉴욕연준 총재, 추가 금리 인상 필요성 언급",
+      "summary": "존 윌리엄스 뉴욕 연방준비은행 총재가 향후 인플레이션이 계속 낮아질 것이라고 확신하면서도 중앙은행의 지속적인 금리 인상이 필요하다고 언급했습니다. 그는 이에 대한 배경으로 인공지능(AI)의 영향을 지목했습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "published": "2026-12-15T20:34:26+00:00"
     },
     {
       "category": "ENERGY & COMMODITIES",
-      "title": "희토류 부족 문제, 미·중 정상회담의 주요 변수로 부상",
-      "summary": "일부 희토류 금속 가격이 중국 가격의 100배 이상으로 폭등하면서 공급 차질 우려가 커지고 있습니다. 이러한 희토류 공급 문제는 엔비디아의 첨단 칩 생산을 위협할 수 있는 요소로 지적됩니다. 이에 따라 마이애미 G20 회의에서 예정된 트럼프 대통령과 시진핑 주석 간 회담의 중요성이 높아졌습니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-      "published": "2026-12-14T15:25:22+00:00"
+      "title": "미국 유가 3월 이후 최저치 기록…중동 지역 불안은 지속",
+      "summary": "미국의 유가 및 연료 가격이 최근 완화되며 3월 초 이후 가장 낮은 수준으로 떨어졌습니다. 그러나 이란이 유조선 공격을 이어가면서 중동의 원유 공급 상황은 여전히 불안정한 상태를 유지하고 있습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+      "published": "2026-12-15T18:04:42+00:00"
     },
     {
       "category": "FINANCIAL MARKETS",
-      "title": "트럼프 측, 주택담보대출 사기 의혹 관련 리사 쿡 연준 이사 비공개 청문회 실시",
-      "summary": "트럼프 대통령 측 비서관들이 리사 쿡 연방준비제도(Fed) 이사에 대한 조사를 진행 중입니다. 입증되지 않은 주택담보대출 사기 혐의를 이유로 트럼프 대통령이 해임을 시도해 온 가운데, 쿡 이사는 비공개 청문회 조사를 받게 됩니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
-      "published": "2026-12-14T17:38:50+00:00"
-    },
-    {
-      "category": "GLOBAL ECONOMY",
-      "title": "유럽중앙은행, 새 유로화 지폐에 새와 강 디자인 적용 예정",
-      "summary": "2002년 처음 유통되기 시작한 유로화 지폐의 차세대 디자인이 새로 개편됩니다. 새 유로화 지폐에는 새와 강의 모습이 포함될 예정입니다. 이 새로운 지폐들은 2030년대부터 실제로 유통될 예정입니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html",
-      "published": "2026-12-14T21:25:55+00:00"
+      "title": "코인베이스, 미국 고객 대상 주식 무기한 선물 상품 출시",
+      "summary": "코인베이스가 24시간 거래 체제로의 확장을 목표로 미국 고객을 위한 주식 무기한 선물 상품을 상장했습니다. 대상 종목에는 JP모건, 맥도날드, 벅셔해서웨이, 엔비디아, 애플 등 55개 주식이 포함됐습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+      "published": "2026-12-15T20:25:57+00:00"
     },
     {
       "category": "TECHNOLOGY & INDUSTRY",
-      "title": "트럼프 미디어, 핵융합 기업 TAE 테크놀로지와 합병 승인",
-      "summary": "트럼프 미디어 주주들이 핵융합 전문 기업인 TAE 테크놀로지와의 합병을 승인했습니다. 이번 합병 결정은 트루스 소셜의 모회사인 트럼프 미디어가 재정적 어려움을 겪고 있는 시점에 이루어졌습니다.",
+      "title": "오라클 견조한 실적 발표…AI 증시 둔화 우려 완화",
+      "summary": "테크 기업 오라클이 견조한 실적과 함께 강한 매출 전망을 발표했습니다. 이번 발표는 시장에 형성됐던 AI 관련 랠리 둔화 우려를 일부 해소하는 데 기여했습니다.",
       "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
-      "published": "2026-12-14T22:29:21+00:00"
+      "url": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
+      "published": "2026-12-15T13:05:17+00:00"
     },
     {
       "category": "TECHNOLOGY & INDUSTRY",
-      "title": "마이크로소프트 클라우드 및 메타 주요 서비스 일시 장애 발생",
-      "summary": "마이크로소프트의 클라우드 서비스인 아주르(Azure)에서 장애가 발생했으나 대부분 복구되었으며, 회사 측은 보안 침해로 인한 것은 아니라고 밝혔습니다. 한편 메타의 인스타그램, 페이스북, 와츠앱 등 주요 서비스도 일시적으로 중단되었다가 복구되었습니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
-      "published": "2026-12-14T11:40:20+00:00"
+      "title": "에어버스, 노스캐롤라이나 공장 확장 및 A350 동체 생산 증대",
+      "summary": "항공기 제조업체 에어버스가 미국 노스캐롤라이나에 위치한 공장 부지를 확장합니다. 회사는 이번 확장을 통해 A350 광구형 여객기의 동체 생산량을 늘릴 예정입니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+      "published": "2026-12-15T16:13:49+00:00"
     },
     {
       "category": "TECHNOLOGY & INDUSTRY",
-      "title": "GM과 포드, 배터리 비용 절감 통해 중국 추격에 박차",
-      "summary": "미국 자동차 제조업체 GM과 포드가 저렴한 배터리를 제작해 전 세계 전기차 전환 흐름에서 살아남기 위해 경쟁하고 있습니다. 그러나 두 기업은 배터리 공급망에서 여전히 중국 업체들에 의존하고 있는 실정입니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
-      "published": "2026-12-14T15:49:50+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "AI 데이터센터 인프라 신생기업들, 자금 조달 리스크 직면",
-      "summary": "'니오클라우드'로 불리는 신생 AI 데이터센터 인프라 기업들이 자금 조달에 대한 우려가 커지면서 위기에 직면하고 있습니다. 이들 기업의 금융 조달 위험성에 대한 지적이 지속적으로 제기되는 상황입니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
-      "published": "2026-12-14T16:04:09+00:00"
-    },
-    {
-      "category": "FINANCIAL MARKETS",
-      "title": "투자회사 AJ 벨, 사이버 공격 의심 정황에 보안 조치 착수",
-      "summary": "영국의 투자 회사 AJ 벨이 보안 사고를 감지했다고 발표했습니다. 회사는 보안 사건 확인 후 영향을 받은 고객들에게 관련 내용을 안내하고 연락을 취하고 있습니다.",
+      "title": "테슬라 자율주행 시스템, 유럽연합(EU) 전역 승인 획득",
+      "summary": "테슬라의 자율주행 시스템이 유럽연합 전역에서 승인을 받았습니다. 테슬라는 향후 영국 시장 출시에 긍정적인 단계라고 평가했으나 일부에서는 안전성에 대한 우려를 제기했습니다.",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T17:52:09+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T14:06:38+00:00"
     },
     {
-      "category": "KOREA",
-      "title": "금감원, 금융권 해킹 및 AI 공격 대응 전담국 신설 추진",
-      "summary": "금융감독원이 잇따르는 금융권 해킹 사고와 인공지능(AI)을 활용한 해킹 공격에 대응하기 위해 연말 조직개편을 추진합니다. 이에 따라 해킹 대응을 전담할 보안 전담국이 신설될 예정입니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214120800002",
-      "published": "2026-12-14T21:13:01+00:00"
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "GM, 스털링 앤더슨 신임 사장 임명…마크 로이스는 부회장 이동",
+      "summary": "제너럴모터스(GM)가 스털링 앤더슨을 마크 로이스의 뒤를 잇는 신임 사장으로 지명했습니다. 마크 로이스 사장은 부회장직을 맡게 되며 이번 경영진 인사 조치는 내년 1월 11일부터 적용됩니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+      "published": "2026-12-15T16:54:45+00:00"
     },
     {
-      "category": "KOREA",
-      "title": "11월 수입물가 국제유가 급락 영향으로 4.1% 하락…두 달 연속 내림세",
-      "summary": "지난달 국제유가가 18% 가까이 급락하면서 수입물가지수가 전월 대비 4.1% 하락하며 두 달 연속 내림세를 보였습니다. 수출물가지수 역시 한 달 만에 하락세로 전환되었습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214166200002",
-      "published": "2026-12-14T21:00:01+00:00"
+      "category": "GLOBAL ECONOMY",
+      "title": "미 법원, 유나이티드헬스 대상 메디케어 과다청구 소송 기각",
+      "summary": "미국 법원이 대형 의료보험사 유나이티드헬스를 상대로 제기된 메디케어 사기 혐의 소송을 기각했습니다. 유나이티드헬스는 민간 메디케어 어드밴티지 플랜 지급과 관련해 수십억 달러를 부당 청구했다는 의혹을 받아왔습니다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html",
+      "published": "2026-12-15T20:13:01+00:00"
     },
     {
-      "category": "KOREA",
-      "title": "한국은행, 13년 만에 실물 금 매입…국내산 금 350㎏ 첫 매입",
-      "summary": "한국은행이 국내에서 생산된 실물 금 350㎏을 매입했다고 14일 밝혔습니다. 한국은행이 실물 금 매입에 나선 것은 13년 만이며, 국내산 금을 매입한 것은 이번이 처음입니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214158900002",
-      "published": "2026-12-14T09:10:08+00:00"
+      "category": "GLOBAL ECONOMY",
+      "title": "영국 10월 임금 상승률 3.4%로 둔화…물가 상승폭 상회 못 해",
+      "summary": "영국의 10월까지 3개월간 정기 임금 상승률이 3.4%로 낮아졌습니다. 인플레이션 영향 반영 시 임금 상승률이 물가 상승폭을 넘어서지 못한 것은 3년 만에 처음입니다.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T08:44:20+00:00"
     },
     {
-      "category": "KOREA",
-      "title": "정부, 개인주주 공개매수 및 주식매수청구권 양도세 완화 추진",
-      "summary": "개인주주가 공개매수에 참여하거나 기업 합병 등에 반대하여 주식매수청구권을 행사할 때 발생하는 세금 부담을 줄이는 방안이 추진됩니다. 정부는 양도소득세와 증권거래세 부담을 절감해 줄 방침입니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214162400002",
-      "published": "2026-12-14T20:57:00+00:00"
-    },
-    {
-      "category": "KOREA",
-      "title": "국내 주요 기업 3곳 중 1곳, 영업 자금만으로 경영재원 마련 어려워",
-      "summary": "국내 주요 기업 3곳 중 1곳은 올해 영업활동을 통해 창출한 자금만으로는 경영에 필요한 재원을 충당하기 어려운 상태인 것으로 나타났습니다. 기업들의 영업 활동 자금 충당 능력 악화가 확인되고 있습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214137800003",
-      "published": "2026-12-14T21:00:10+00:00"
+      "category": "GLOBAL ECONOMY",
+      "title": "미·중 기술 갈등 속 반도체 및 로봇 공급망 주도권 경쟁",
+      "summary": "공급망 무기화 속에 미국이 반도체 기술을 통제하는 반면 중국은 로봇 산업을 주도하고 있습니다. 주요 국가들은 통제 가능한 핵심 기술점 확보에 주력하는 양상입니다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/us-china-trade-war-chips-robots.html",
+      "published": null
     }
   ],
-  "date": "2026-12-15",
-  "window_start": "2026-12-14T07:18:48.224360+00:00",
-  "window_end": "2026-12-14T23:18:48.224360+00:00"
+  "date": "2026-12-16",
+  "window_start": "2026-12-15T07:17:57.303914+00:00",
+  "window_end": "2026-12-15T23:17:57.303914+00:00"
 }
