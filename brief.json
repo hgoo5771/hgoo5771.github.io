@@ -1,128 +1,128 @@
 {
-  "summary": "밤사이 미 연방준비제도 관계자의 추가 금리 인상 발언과 미국 11월 근원 도매물가 상승으로 통화정책에 대한 경계감이 유지됐습니다. 테슬라의 자율주행 EU 승인과 오라클의 견조한 실적 발표, 에어버스의 미국 생산 라인 확대 등 글로벌 산업계 소식도 이어졌습니다. 국내 시장에서는 11월 취업자 수 증가 폭이 5개월 만에 최소치를 기록하고 코스피가 하락세를 보인 가운데, HD현대일렉트릭의 대규모 전력 인프라 투자와 기업들의 법인세 납부액 급증 소식이 전해졌습니다.",
+  "summary": "밤사이 미·중 정상의 반도체 협력 논의와 주요국 금리 방향성 전망, 유가 변동 등 글로벌 주요 경제 및 금융 이슈가 잇따랐습니다. 가상자산 및 토큰화 증권 관련 시장 규제 완화와 서비스 신규 출범 조치도 이어졌습니다. 국내 시장에서는 환율 상승과 중앙은행 지방 이전 논란 속에서도 반도체 호황에 따른 기업 실적 호조에 힘입어 코스피가 5,000선을 사수했습니다.",
   "items": [
     {
-      "category": "KOREA",
-      "title": "한국 11월 취업자 수 9만4천명 증가…5개월 만에 최소 폭 기록",
-      "summary": "지난 11월 한국의 취업자 수 증가 폭이 9만4천명에 그치며 10만명을 밑돌았습니다. 이는 5개월 만에 가장 낮아진 수준으로 내수와 청년 고용 시장 한파의 영향을 받았습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261216020751002",
-      "published": "2026-12-15T23:01:31+00:00"
+      "category": "GLOBAL ECONOMY",
+      "title": "미·중 정상, 반도체 협력 논의 진행",
+      "summary": "트럼프 미국 대통령과 시진핑 중국 국가주석이 반도체 관련 협력에 합의했다고 신화통신이 보도했습니다. 양국은 특정 제품이나 미국 수출 규제 변경 여부를 명시하지 않은 채 반도체 분야 협력을 진행하기로 합의했습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+      "published": "2026-12-16T07:58:06+00:00"
     },
     {
-      "category": "KOREA",
-      "title": "국내 500대 기업 3분기 누적 법인세 71조원…전년비 2.3배",
-      "summary": "올해 3분기까지 국내 500대 기업이 납부한 법인세 총액이 71조원으로 집계됐습니다. 이는 지난해 같은 기간과 비교해 2.3배 늘어난 수준입니다. 삼성전자와 SK하이닉스 두 기업의 법인세 납부액이 41조원을 차지했습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261215153600003",
-      "published": "2026-12-15T21:03:00+00:00"
-    },
-    {
-      "category": "KOREA",
-      "title": "HD현대일렉트릭, 5,919억원 규모 전력 인프라 시설 투자 결정",
-      "summary": "HD현대일렉트릭이 글로벌 AI 데이터센터 확대로 인한 전력 인프라 수요 폭증에 대응하기 위해 약 6천억원 규모의 투자를 집행합니다. 회사는 5,919억원을 투입해 관련 생산 능력을 확대할 계획입니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261215160100003",
-      "published": "2026-12-15T08:11:44+00:00"
-    },
-    {
-      "category": "KOREA",
-      "title": "SK하이닉스 자사주 매입 종료 임박 속에 코스피 5,000선 하락세",
-      "summary": "코스피 지수가 2.4% 내린 5,010에 마감하며 장중 최저치를 기록하는 등 변동성이 커졌습니다. SK하이닉스의 20조원 규모 자사주 매입 종료 시점이 다가오면서 증시 수급에 대한 악영향 우려가 반영됐습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261215074651008",
-      "published": "2026-12-15T07:26:34+00:00"
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "엔비디아 CEO 젠슨 황, 추가 이성 관계 인정 논란",
+      "summary": "엔비디아의 젠슨 황 CEO가 슬로베니아 및 대만 출신 여성을 포함한 최소 두 명 이상의 외국 국적 여성과 관계를 가졌음을 인정했습니다. 이는 황 CEO가 의회 청문회 선서 증언에서 진술한 내용과의 불일치 의혹을 일으키며 우려를 낳고 있습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "published": "2026-12-16T07:25:17+00:00"
     },
     {
       "category": "GLOBAL ECONOMY",
-      "title": "미국 11월 도매물가 0.1% 하락…근원 물가는 0.4% 상승",
-      "summary": "지난 11월 미국의 도매물가가 전월 대비 0.1% 하락했습니다. 다만 식료품과 에너지를 제외한 근원 도매물가는 0.4% 상승한 것으로 나타났습니다. 기저의 물가 압력이 일부 유지되고 있습니다.",
+      "title": "일본 11월 수출 증가율 시장 예상치 하회",
+      "summary": "지난 11월 일본의 수출 증가율이 11.5%를 기록하며 2월 이후 가장 완만한 성장세를 보였습니다. 이는 시장 예상치를 크게 하회한 수치이며 수입은 예상치를 상회했습니다.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-      "published": "2026-12-15T15:45:12+00:00"
+      "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "published": "2026-12-16T01:30:39+00:00"
+    },
+    {
+      "category": "GLOBAL ECONOMY",
+      "title": "영국 11월 물가상승률 3.6% 유지",
+      "summary": "영국의 11월 소비자물가 상승률이 3.6%를 유지했습니다. 식료품과 의류 가격 인상에도 불구하고 디젤 및 휘발유 가격 하락이 이를 상쇄한 것으로 집계되었습니다.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T09:11:30+00:00"
     },
     {
       "category": "FINANCIAL MARKETS",
-      "title": "존 윌리엄스 뉴욕연준 총재, 추가 금리 인상 필요성 언급",
-      "summary": "존 윌리엄스 뉴욕 연방준비은행 총재가 향후 인플레이션이 계속 낮아질 것이라고 확신하면서도 중앙은행의 지속적인 금리 인상이 필요하다고 언급했습니다. 그는 이에 대한 배경으로 인공지능(AI)의 영향을 지목했습니다.",
+      "title": "뉴욕 연은 총재 금리 인상 발언 및 시장 전망 변화",
+      "summary": "존 윌리엄스 뉴욕 연방준비은행 총재는 인플레이션 하락세에 대한 신뢰를 표명하면서도 긴축 및 금리 인상을 지속할 필요가 있다고 지적했습니다. 한편 시장에서는 뉴욕 연은 총재 발언 이후 연준의 금리 인상이 내년 1월에 마무리될 것이라는 전망이 제기되었습니다.",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
       "published": "2026-12-15T20:34:26+00:00"
     },
     {
-      "category": "ENERGY & COMMODITIES",
-      "title": "미국 유가 3월 이후 최저치 기록…중동 지역 불안은 지속",
-      "summary": "미국의 유가 및 연료 가격이 최근 완화되며 3월 초 이후 가장 낮은 수준으로 떨어졌습니다. 그러나 이란이 유조선 공격을 이어가면서 중동의 원유 공급 상황은 여전히 불안정한 상태를 유지하고 있습니다.",
+      "category": "FINANCIAL MARKETS",
+      "title": "미국 SEC, 위즈덤트리의 주식 ETF 토큰화 진행 허용",
+      "summary": "미국 증권거래위원회(SEC)가 자산운용사 위즈덤트리에 주요 미국 주식시장 지수 ETF의 토큰화 진행을 승인하는 무조치 서한(no-action letter)을 발급했습니다. 이에 따라 위즈덤트리는 규제 집행에 대한 우려 없이 토큰화를 추진할 수 있게 되었습니다.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-      "published": "2026-12-15T18:04:42+00:00"
+      "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+      "published": "2026-12-16T03:40:23+00:00"
     },
     {
       "category": "FINANCIAL MARKETS",
-      "title": "코인베이스, 미국 고객 대상 주식 무기한 선물 상품 출시",
-      "summary": "코인베이스가 24시간 거래 체제로의 확장을 목표로 미국 고객을 위한 주식 무기한 선물 상품을 상장했습니다. 대상 종목에는 JP모건, 맥도날드, 벅셔해서웨이, 엔비디아, 애플 등 55개 주식이 포함됐습니다.",
+      "title": "코인베이스, 미국 고객 대상 주식 무기한 선물 출시",
+      "summary": "가상자산 거래소 코인베이스가 미국 고객을 대상으로 주식 무기한 선물 거래 서비스를 상장했습니다. 거래 대상 주식에는 JP모건, 맥도날드, 버크셔 해서웨이, 엔비디아, 애플 등 총 55개 종목이 포함됩니다.",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
       "published": "2026-12-15T20:25:57+00:00"
     },
     {
+      "category": "ENERGY & COMMODITIES",
+      "title": "국제 유가 완화 및 휘발유 가격 변동성 지속",
+      "summary": "미국 휘발유 가격이 3월 초 이후 가장 낮은 수준으로 하락했으나 12월 중순 기준으로는 여전히 높은 편을 유지하고 있습니다. 최근 유가가 안정세를 보였으나 이란의 유조선 공격 등 중동의 공급 불안 요소는 지속되는 상황입니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+      "published": "2026-12-15T18:04:42+00:00"
+    },
+    {
       "category": "TECHNOLOGY & INDUSTRY",
-      "title": "오라클 견조한 실적 발표…AI 증시 둔화 우려 완화",
-      "summary": "테크 기업 오라클이 견조한 실적과 함께 강한 매출 전망을 발표했습니다. 이번 발표는 시장에 형성됐던 AI 관련 랠리 둔화 우려를 일부 해소하는 데 기여했습니다.",
+      "title": "미 FDA, 다중 암 검출 혈액 검사 '갤러리' 승인",
+      "summary": "미국 식품의약국(FDA)이 다중 암을 검출하는 혈액 검사 기술인 '갤러리(Galleri)'를 승인했습니다. 이번 승인으로 제품 활용 폭이 확대될 수 있으나 전문가들은 해당 검사의 실질적 이점이 검증되지 않았고 후속 검사 혼란을 야기할 수 있다고 경고했습니다.",
       "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
-      "published": "2026-12-15T13:05:17+00:00"
+      "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+      "published": "2026-12-15T22:16:15+00:00"
     },
     {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "에어버스, 노스캐롤라이나 공장 확장 및 A350 동체 생산 증대",
-      "summary": "항공기 제조업체 에어버스가 미국 노스캐롤라이나에 위치한 공장 부지를 확장합니다. 회사는 이번 확장을 통해 A350 광구형 여객기의 동체 생산량을 늘릴 예정입니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
-      "published": "2026-12-15T16:13:49+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "테슬라 자율주행 시스템, 유럽연합(EU) 전역 승인 획득",
-      "summary": "테슬라의 자율주행 시스템이 유럽연합 전역에서 승인을 받았습니다. 테슬라는 향후 영국 시장 출시에 긍정적인 단계라고 평가했으나 일부에서는 안전성에 대한 우려를 제기했습니다.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T14:06:38+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "GM, 스털링 앤더슨 신임 사장 임명…마크 로이스는 부회장 이동",
-      "summary": "제너럴모터스(GM)가 스털링 앤더슨을 마크 로이스의 뒤를 잇는 신임 사장으로 지명했습니다. 마크 로이스 사장은 부회장직을 맡게 되며 이번 경영진 인사 조치는 내년 1월 11일부터 적용됩니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-      "published": "2026-12-15T16:54:45+00:00"
-    },
-    {
-      "category": "GLOBAL ECONOMY",
-      "title": "미 법원, 유나이티드헬스 대상 메디케어 과다청구 소송 기각",
-      "summary": "미국 법원이 대형 의료보험사 유나이티드헬스를 상대로 제기된 메디케어 사기 혐의 소송을 기각했습니다. 유나이티드헬스는 민간 메디케어 어드밴티지 플랜 지급과 관련해 수십억 달러를 부당 청구했다는 의혹을 받아왔습니다.",
+      "category": "FINANCIAL MARKETS",
+      "title": "유나이티드헬스 대상 메디케어 사기 소송 기각",
+      "summary": "미국 법원이 대형 보험사 유나이티드헬스를 상대로 제기된 메디케어 사기 소송을 기각했습니다. 해당 회사는 민간 메디케어 어드밴티지 플랜 지급과 관련해 미국 정부에 수십억 달러를 과다 청구했다는 혐의로 고소당한 바 있습니다.",
       "source": "New York Times",
       "url": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html",
-      "published": "2026-12-15T20:13:01+00:00"
+      "published": "2026-12-15T20:13:02+00:00"
     },
     {
-      "category": "GLOBAL ECONOMY",
-      "title": "영국 10월 임금 상승률 3.4%로 둔화…물가 상승폭 상회 못 해",
-      "summary": "영국의 10월까지 3개월간 정기 임금 상승률이 3.4%로 낮아졌습니다. 인플레이션 영향 반영 시 임금 상승률이 물가 상승폭을 넘어서지 못한 것은 3년 만에 처음입니다.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T08:44:20+00:00"
+      "category": "KOREA",
+      "title": "국내 증권사 유동성 비율 규제 대상 전체 확대",
+      "summary": "내년부터 증권사 유동성비율 규제 적용 대상이 기존 23곳에서 중소형사를 포함한 국내 증권사 전체 49곳으로 확대됩니다. 금융 당국은 국내 전체 증권사의 유동성 관리 수준을 강화할 방침입니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261216161200002",
+      "published": "2026-12-16T08:24:00+00:00"
     },
     {
-      "category": "GLOBAL ECONOMY",
-      "title": "미·중 기술 갈등 속 반도체 및 로봇 공급망 주도권 경쟁",
-      "summary": "공급망 무기화 속에 미국이 반도체 기술을 통제하는 반면 중국은 로봇 산업을 주도하고 있습니다. 주요 국가들은 통제 가능한 핵심 기술점 확보에 주력하는 양상입니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/15/us-china-trade-war-chips-robots.html",
-      "published": null
+      "category": "KOREA",
+      "title": "신현송 한은 총재, 한국은행 지방 이전 반대 입장 표명",
+      "summary": "신현송 한국은행 총재는 정부의 한국은행 본점 지방 이전 추진에 대해 대내외 신뢰를 훼손하고 신인도에 부정적 영향을 준다고 밝혔습니다. 신 총재는 중앙은행 본점이 금융결제 망이 자리한 경제·금융 중심지에 위치해야 한다고 강조했습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261216138451002",
+      "published": "2026-12-16T06:48:48+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "원/달러 환율 이틀 새 30원 가량 상승하며 1,350원선 돌파",
+      "summary": "원/달러 환율이 상승세를 보이며 1,350원대로 올랐습니다. 이는 약 한 달 만에 가장 높은 환율 수준입니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261216140500002",
+      "published": "2026-12-16T06:44:09+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "반도체 호황으로 3분기 국내 기업 매출·영업이익률 역대 최고 경신",
+      "summary": "반도체 산업 호황에 힘입어 올해 3분기 국내 기업의 매출 증가율과 영업이익률이 2분기 연속 역대 최고치를 기록했습니다. 실적 호조가 나타난 반면 경영 난항을 겪는 기업도 급증하는 등 양극화 현상이 부각되었습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261216087800002",
+      "published": "2026-12-16T03:00:05+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "코스피, 장중 반등으로 5,000선 사수 마감",
+      "summary": "코스피 지수가 하락 출발을 딛고 장중 반등에 성공하며 5,000선을 지켜냈습니다. 반면 코스닥 지수는 1% 하락한 채 거래를 마쳤습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261216139551008",
+      "published": "2026-12-16T07:02:00+00:00"
     }
   ],
   "date": "2026-12-16",
-  "window_start": "2026-12-15T07:17:57.303914+00:00",
-  "window_end": "2026-12-15T23:17:57.303914+00:00"
+  "window_start": "2026-12-15T17:31:46.906107+00:00",
+  "window_end": "2026-12-16T09:31:46.906107+00:00"
 }
