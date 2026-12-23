@@ -1,128 +1,128 @@
 {
-  "summary": "밤사이 미국 의회의 대중국 AI 반도체 수출 통제 강화 법안 추진에 대해 중국과 주요 우방국들의 반발이 잇따랐습니다. 중동 지역의 무력 충돌 격화 영향으로 국제유가는 3% 넘게 급등했으며, 미국 10년물 국채 금리는 인플레이션 지표 발표를 대기하며 5% 선을 유지했습니다. 국내에서는 2030년까지 퇴직금 사외적립 의무화 추진, 한국은행 본점 지방 이전 반발, 내년 공공기관 총인건비 인상 등 노동 및 경제 정책 소식이 전해졌습니다.",
+  "summary": "밤사이 미국과 중국이 무역 휴전을 6개월 연장한 가운데, 미국의 대중국 반도체 수출 통제 법안과 관련된 불확실성이 지속되었습니다. 미국에서는 연방준비제도가 선호하는 물가 지표가 예상보다 높게 나타나고 국채 금리가 상승하는 등 인플레이션 압력이 이어졌습니다. 국내에서는 정부의 제2차 공공기관 지방이전 계획에 한국은행 등이 포함되면서 반발과 논란이 일어났고, 피치는 한국의 국가신용등급을 'AA-'로 유지했습니다.",
   "items": [
     {
       "category": "GLOBAL ECONOMY",
-      "title": "미 대중국 AI 반도체 수출 규제 추진에 중국·유럽·일본 반발",
-      "summary": "미국 의회가 대중국 첨단 AI 반도체 수출 통제를 강화하는 법안을 통과시키면서 글로벌 반도체 주가가 하락했습니다. 중국 상무부는 이에 대응 조치를 경고했으며 유럽과 일본 등 우방국에서도 첨단 기술 구매가 어려워질 수 있다는 반발이 제기되었습니다. 트럼프 대통령은 법안 서명 여부에 대해 추이를 지켜보겠다고 언급했습니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
-      "published": "2026-12-22T15:54:21+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "스페이스X, 스타십 시험비행서 부스터와 우주선 최초 동시 회수 성공",
-      "summary": "스페이스X가 최근 진행된 시험비행에서 스타십 우주선의 상단부를 성공적으로 회수했습니다. 이전에 부스터를 회수한 데 이어 상단부까지 회수하는 데 처음으로 성공하며 발사체 회수 기록을 세웠습니다.",
+      "title": "미·중, 무역 휴전 6개월 연장 합의",
+      "summary": "미국과 중국이 무역 휴전을 6개월 연장하기로 합의했습니다. 이는 미국이 AI 반도체 수출 통제 법안을 저울질하는 가운데 중국의 보복 가능성을 완화하기 위한 조치로 풀이됩니다.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-      "published": "2026-12-22T21:20:44+00:00"
-    },
-    {
-      "category": "GLOBAL ECONOMY",
-      "title": "미국 연말 쇼핑 시즌 리테일 매출 5.7% 증가하며 예상 상회",
-      "summary": "마스터카드 발표에 따르면 경제적 압박에도 불구하고 이번 연말 쇼핑 시즌 미국 리테일 매출이 전년 대비 5.7% 증가해 예상치를 넘어섰습니다. 온라인 구매 외에도 오프라인 쇼핑몰로 복귀하는 소비자들이 눈에 띄게 늘어났습니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.html",
-      "published": "2026-12-22T13:00:05+00:00"
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "published": "2026-12-23T22:12:49+00:00"
     },
     {
       "category": "FINANCIAL MARKETS",
-      "title": "미국 10년물 국채 금리 5% 이상 유지를 나타내며 물가 지표 대기",
-      "summary": "주요 인플레이션 지표 발표를 앞두고 미국 국채 금리가 보합세를 보이며 10년물 금리가 5% 선 위에 머물렀습니다. 연휴로 단축된 거래 주간 속에서 투자자들은 향후 발표될 물가 지표를 주목하고 있습니다.",
+      "title": "미국 11월 PCE 인플레이션 가속화 및 국채 금리 상승",
+      "summary": "미 연방준비제도가 선호하는 인플레이션 지표인 개인소비지출(PCE) 물가지수가 전년 동기 대비 가속화된 것으로 나타났습니다. 물가 압력이 지속되면서 10년 만기 미 국채 수익률은 5.02%로 상승했습니다.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-      "published": "2026-12-22T21:02:42+00:00"
+      "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+      "published": "2026-12-23T21:10:57+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "피치, 한국 국가신용등급 'AA-' 유지…내년 성장률 3.7% 전망",
+      "summary": "국제 신용평가사 피치가 한국의 장기 외화표시 발행자등급을 'AA-', 전망을 '안정적'으로 유지했습니다. 피치는 내년 한국의 경제성장률을 3.7%로 전망했습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261223177051008",
+      "published": "2026-12-23T11:52:48+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "정부 제2차 공공기관 이전 계획 발표에 한국은행 등 반발",
+      "summary": "정부가 제2차 공공기관 지방 이전 계획에 한국은행과 농협·수협중앙회를 포함했습니다. 이에 한국은행 임직원들이 본점 세종 이전 계획에 반발하며 대규모 집회와 행진을 벌였습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261223173351002",
+      "published": "2026-12-23T12:52:32+00:00"
+    },
+    {
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "SK하이닉스, AI·반도체 펀드에 13조 4천억 원 출자 결정",
+      "summary": "SK하이닉스가 인공지능 산업의 장기 성장 참여 및 투자 수익 제고를 위해 AI·반도체 펀드에 100억 달러(약 13조 4천억 원) 출자를 결정했습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224018000003",
+      "published": "2026-12-23T22:44:46+00:00"
     },
     {
       "category": "ENERGY & COMMODITIES",
-      "title": "중동 무력충돌 격화로 국제유가 3%대 급등…브렌트유 5일 연속 상승",
-      "summary": "중동 지역에서 무력 충돌이 격화됨에 따라 국제유가가 3% 넘게 급등했습니다. 브렌트유 가격은 5일 연속 상승세를 기록하며 원유 시장의 불안을 반영했습니다.",
+      "title": "트럼프 '당장 이란 공격 계획 없다' 발언에 국제유가 3%대 급락",
+      "summary": "도널드 트럼프 미국 대통령이 당장 이란에 대한 추가 공격 계획은 없다고 밝히면서 국제유가가 3%대 하락세를 기록했습니다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223008800072",
-      "published": "2026-12-22T21:08:59+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "SAP, AI 기업용 기획 스타트업 '피그먼트' 30억 달러에 인수 추진",
-      "summary": "SAP가 AI 분야의 입지를 확대하기 위해 비즈니스 기획 스타트업인 피그먼트(Pigment) 인수에 합의했습니다. 인수 금액은 약 30억 달러 규모로 알려졌습니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-      "published": "2026-12-22T16:32:32+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "오픈AI와 앤스로픽, 연말 AI 모델 잇따라 출시하며 경쟁 가속화",
-      "summary": "오픈AI와 앤스로픽 등 주요 AI 기업들이 연말 사이버 위협 속에서도 새로운 AI 모델을 대거 공개했습니다. 양사는 잇따른 신모델 출시를 통해 기술 주도권 확보를 위한 경쟁을 이어가고 있습니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-      "published": "2026-12-22T12:54:40+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "브라이언 로버츠 컴캐스트 회장, 버선트 지분 렌 블라바트닉에 매각",
-      "summary": "브라이언 로버츠 컴캐스트 공동 CEO가 케이블 TV 기업인 버선트(Versant) 지분을 투자자 렌 블라바트닉 측에 매각합니다. 이번 지분 매각으로 렌 블라바트닉의 펀드는 버선트 의결권의 33.3%를 소유하게 됩니다.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-      "published": "2026-12-22T21:19:22+00:00"
+      "url": "https://www.yna.co.kr/view/AKR20261224006000072",
+      "published": "2026-12-23T20:42:32+00:00"
     },
     {
       "category": "GLOBAL ECONOMY",
-      "title": "미 재무부·국세청, 일부 합법 이민자 대상 환급형 세액공제 제한",
-      "summary": "트럼프 행정부가 자녀 세액공제 및 근로소득 세액공제를 비롯한 4개 환급형 세액공제 항목의 이민자 접근을 제한했습니다. 이에 따라 최대 70만 명의 세금 신고자가 영향을 받을 수 있습니다.",
+      "title": "트럼프, 농업 안전망 강화 및 SNAP 지원 유지 담은 농업법 서명",
+      "summary": "도널드 트럼프 미국 대통령이 2018년 이후 처음으로 제정된 농업법(Farm Bill)에 서명했습니다. 이번 법안은 에탄올, 미국 소고기 생산자 및 SNAP(식품 지원 프로그램) 수혜자들에게 혜택을 제공합니다.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
-      "published": "2026-12-22T18:18:48+00:00"
+      "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+      "published": "2026-12-23T22:19:53+00:00"
     },
     {
-      "category": "KOREA",
-      "title": "퇴직금 체불 막는다…2030년까지 모든 사업장 사외적립 추진",
-      "summary": "정부가 퇴직금 체불 방지를 위해 오는 2030년까지 모든 사업장의 퇴직급여를 회사 외부에 단계적으로 의무 적립하도록 추진합니다. 이를 통해 근로자의 수급권을 확보하고 임금 체불 발생 가능성을 낮출 계획입니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223051900530",
-      "published": "2026-12-23T01:10:45+00:00"
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "스페이스X, 우크라이나의 무단 드론 사용으로 스타링크 속도 제한",
+      "summary": "스페이스X는 우크라이나가 자사 스타링크 네트워크를 군사 드론 운용에 무단으로 사용한 것을 발견하고 서비스 속도 제한 조치를 취했다고 밝혔습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "published": "2026-12-23T21:55:01+00:00"
     },
     {
-      "category": "KOREA",
-      "title": "한국은행 노조, 본점 지방 이전 추진 발표 앞두고 반발 집회",
-      "summary": "한국은행 노동조합이 정부의 공공기관 지방 이전 대상 발표를 앞두고 본점 이전에 반발하며 집회를 열었습니다. 노조 측은 본점의 지방 이전에 반대하며 끝까지 투쟁하겠다는 방침을 밝혔습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223040800002",
-      "published": "2026-12-23T00:32:48+00:00"
-    },
-    {
-      "category": "KOREA",
-      "title": "내년 한국 1인당 GDP 5만달러 달성 전망…환율 조건이 변수",
-      "summary": "한국의 1인당 국내총생산(GDP)이 올해 4만달러를 넘어선 데 이어 내년 5만달러 진입을 바라보고 있습니다. 원/달러 환율이 1,388.7원 밑을 유지한다면 1인당 GDP 5만달러 달성이 가능할 것으로 추정됩니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261222163900002",
-      "published": "2026-12-22T20:15:25+00:00"
+      "category": "GLOBAL ECONOMY",
+      "title": "IMF, 우크라이나에 16억 달러 승인하며 부채 지속 불가능성 경고",
+      "summary": "국제통화기금(IMF)이 우크라이나에 16억 달러 지원을 승인했습니다. 이와 함께 러시아의 공격으로 경제가 위축된 상황에서 추가 구조조정 없이는 우크라이나의 부채가 지속 불가능하다고 경고했습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+      "published": "2026-12-23T09:44:20+00:00"
     },
     {
       "category": "FINANCIAL MARKETS",
-      "title": "삼성전자·SK하이닉스, 미국 반도체주 급락에도 장 초반 2%대 강세",
-      "summary": "미국 의회의 대중 반도체 수출 통제 법안 여파로 미 반도체 관련 주가가 급락했으나 국내 시장에서는 삼성전자와 SK하이닉스가 상승세를 나타냈습니다. 23일 장 초반 두 종목 모두 2%대 강세를 보였습니다.",
+      "title": "기업 워크아웃 2030년까지 연장하는 기촉법 국회 통과",
+      "summary": "기업의 경영 정상화를 지원하는 워크아웃 제도의 근거 법안인 기업구조조정촉진법(기촉법)이 국회를 통과하여 2030년 말까지 연장되었습니다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223037600008",
-      "published": "2026-12-23T00:16:02+00:00"
+      "url": "https://www.yna.co.kr/view/AKR20261223148700002",
+      "published": "2026-12-23T08:01:25+00:00"
     },
     {
       "category": "KOREA",
-      "title": "증권사의 일방적 계약 해지·마일리지 소멸 불공정 약관 적발",
-      "summary": "증권사가 모호한 사유로 고객과의 계약을 일방 해지하거나 마일리지를 임의 소멸시킬 수 있도록 한 불공정 약관 수십 건이 적발되었습니다. 이에 따라 불공정한 금융 약관 시정이 추진됩니다.",
+      "title": "공정위, 쿠팡의 현장조사 방해 혐의 제재 착수",
+      "summary": "공정거래위원회가 지난 9월 공정거래법 위반 의혹과 관련된 현장 조사에서 USB 등 자료를 제출하지 않고 조사를 방해한 혐의로 쿠팡에 대한 제재 절차에 착수했습니다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223040300002",
-      "published": "2026-12-23T01:00:01+00:00"
+      "url": "https://www.yna.co.kr/view/AKR20261223186200002",
+      "published": "2026-12-23T14:43:57+00:00"
     },
     {
       "category": "KOREA",
-      "title": "내년 공공기관 총인건비 3.9% 인상…통폐합 직원 수당 지급",
-      "summary": "내년도 공공기관 총인건비가 전년 대비 3.9% 오른 조치를 포함한 지침이 확정되었습니다. 아울러 기관 통폐합 대상 직원에게는 최대 480만원의 수당이 지급됩니다.",
+      "title": "NH농협금융지주 차기 회장에 이세훈 금감원 수석부원장 내정",
+      "summary": "NH농협금융지주의 차기 회장 후보로 이세훈 금융감독원 수석부원장이 내정되었습니다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223040000002",
-      "published": "2026-12-23T01:00:02+00:00"
+      "url": "https://www.yna.co.kr/view/AKR20261223173200002",
+      "published": "2026-12-23T10:23:12+00:00"
+    },
+    {
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "ASML, 미국 AI 반도체 수출 통제 법안에 반대 로비 추진",
+      "summary": "ASML은 중국 내 특정 노광 장비의 판매 및 서비스를 제한할 수 있는 미국의 대중국 AI 반도체 수출 통제 법안에 대해 반대 로비를 추진할 계획입니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "published": "2026-12-23T17:10:38+00:00"
+    },
+    {
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "스페이스X, 스타십 로켓 시험비행에서 부스터와 우주선 회수 성공",
+      "summary": "스페이스X가 진행한 최신 스타십 로켓 시험비행에서 상단부 우주선과 부스터를 모두 회수하는 데 성공했습니다.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+      "published": "2026-12-23T13:27:10+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "국내 3분기 건설공사 계약액 77조 원…민간 반도체·주택 사업 증가",
+      "summary": "올해 3분기 건설공사 계약액이 민간의 반도체 생산시설 건설과 주택 사업 증가에 힘입어 작년 동기 대비 30% 증가한 77조 원을 기록했습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261223156000003",
+      "published": "2026-12-23T21:00:05+00:00"
     }
   ],
-  "date": "2026-12-23",
-  "window_start": "2026-12-22T09:28:10.736386+00:00",
-  "window_end": "2026-12-23T01:28:10.736386+00:00"
+  "date": "2026-12-24",
+  "window_start": "2026-12-23T07:06:03.870815+00:00",
+  "window_end": "2026-12-23T23:06:03.870815+00:00"
 }
