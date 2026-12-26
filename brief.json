@@ -1,128 +1,128 @@
 {
-  "summary": "밤사이 미국과 중국은 무역 휴전 기간을 6개월 연장하기로 합의하며 시장 우려를 완화했습니다. 한편 미국의 11월 PCE 물가지수가 3.8% 상승하고 미 달러화 가치가 강세를 보이는 등 물가와 금융 시장의 긴장이 이어졌습니다. 또한 국내외에서 해킹 및 사이버 위험에 대한 경각심이 높아지며 관련 보험 수요 증가와 금융권의 보안 강화 조치가 잇따랐습니다.",
+  "summary": "글로벌 시장에서는 미·중 반도체 갈등과 안보, 에너지 변수가 지속되는 가운데 AI 기술 관련 이슈가 주목받았습니다. 국내 금융시장은 신용융자잔고 증가와 주요 기업 신용도 희비 속에서 생산·소비·투자 지표 발표를 앞두고 있습니다. 한편 국내 유가는 32주 연속 하락세를 이어갔고 퀵커머스 및 항공 등 주요 산업군의 서비스 변화도 관측되었습니다.",
   "items": [
     {
       "category": "GLOBAL ECONOMY",
-      "title": "미국과 중국, 무역 휴전 6개월 연장 합의",
-      "summary": "미국과 중국이 무역 휴전 기간을 6개월 연장해 내년 7월까지 늘리기로 합의했습니다. 이번 조치는 미국의 신규 반도체 규제 강화 움직임 속에서 중국의 보복 조치 우려를 완화하기 위해 이루어졌습니다.",
+      "title": "중국, 미국의 반도체법에 따른 글로벌 경제 혼란 경고",
+      "summary": "중국은 미국의 반도체 법안에 대해 글로벌 경제 혼란 가능성을 경고했습니다. 트럼프는 해당 입법이 대규모 무역 전쟁과 그 이상의 결과를 초래할 가능성이 높다고 인정했습니다.",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T14:25:11+00:00"
-    },
-    {
-      "category": "GLOBAL ECONOMY",
-      "title": "미국 11월 개인소비지출(PCE) 물가지수 3.8% 상승",
-      "summary": "미국 연방준비제도가 선호하는 물가 지표인 11월 개인소비지출(PCE) 지수가 전년 동기 대비 3.8% 상승했습니다. 이에 따라 미국 소비자들에 대한 물가 상승 압력이 지속되고 있는 것으로 나타났습니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-      "published": "2026-12-24T17:34:55+00:00"
-    },
-    {
-      "category": "FINANCIAL MARKETS",
-      "title": "올해 미 달러화 가치 7.9% 상승…4년 만에 최대 상승률 눈앞",
-      "summary": "미국 연방준비제도의 추가 금리 인상 전망에 힘입어 미 달러화 가치가 올해 7.9% 올랐습니다. 이는 2022년 이후 가장 높은 연간 상승률 기록을 눈앞에 두고 있습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261225016900009",
-      "published": "2026-12-24T23:59:42+00:00"
-    },
-    {
-      "category": "ENERGY & COMMODITIES",
-      "title": "트럼프 대통령 이란 관련 신중론 속 국제유가 혼조…WTI 0.4% 하락",
-      "summary": "도널드 트럼프 미국 대통령이 이란에 대한 즉각적인 군사 행동 가능성을 배제하면서 국제유가가 혼조세를 보였습니다. 뉴욕 시장에서 WTI 유가는 0.4% 하락 마감했습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261225006100072",
-      "published": "2026-12-24T20:32:07+00:00"
-    },
-    {
-      "category": "ENERGY & COMMODITIES",
-      "title": "미국 디젤 가격, 수개월 만에 갤런당 5달러 미만으로 하락",
-      "summary": "온화한 날씨와 정제소 생산량 증가로 미 디젤 가격이 수개월 만에 처음으로 갤런당 5달러 아래로 떨어졌습니다. 하지만 여전히 이란 전쟁 초기 당시보다 33% 높은 수준을 유지하고 있습니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
-      "published": "2026-12-24T19:15:21+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T14:01:20+00:00"
     },
     {
       "category": "TECHNOLOGY & INDUSTRY",
-      "title": "싱가포르 당국, 엔비디아 반도체 밀수 의혹 데이터센터 기업 기소 방침",
-      "summary": "싱가포르 정부가 엔비디아 반도체 밀수 스캔들의 중심에 있는 데이터센터 기업 메가스피드를 형사 기소할 예정입니다. 한편 엔비디아 파트너사인 슈퍼마이크로 역시 중국 구매자에 대한 제한 품목 서버 공급 문제로 미국 당국의 조사를 받고 있습니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
-      "published": "2026-12-24T16:45:13+00:00"
-    },
-    {
-      "category": "FINANCIAL MARKETS",
-      "title": "영국 담배기업 임페리얼 브랜드, 300억 파운드에 인수되며 상장 폐지 수순",
-      "summary": "다비도프 담배와 블루 전자담배 브랜드 보유사인 임페리얼 브랜드가 300억 파운드 규모의 매각 계약을 추진하며 영국 FTSE 100 지수를 탈퇴할 예정입니다. 이는 최근 영국 주식시장을 떠나는 대형 기업 행렬의 연장선입니다.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T15:28:06+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "네덜란드 당국, 메타 스마트글래스 판매 금지 조치",
-      "summary": "네덜란드 당국이 메타의 스마트글래스 제품 판매를 금지했습니다. 메타 측은 이번 조치가 제품 및 개인정보 보호 평가에 관한 오류에 기반했다며 항소하겠다고 밝혔습니다.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T16:40:54+00:00"
-    },
-    {
-      "category": "TECHNOLOGY & INDUSTRY",
-      "title": "스페이스X, 군사 드론 사용 이유로 우크라이나 내 스타링크 기능 제한",
-      "summary": "스페이스X가 우크라이나 군의 드론 운용에 위성 인터넷 서비스가 활용된 사실을 확인하고 서비스 사용 제한 조치를 취했다고 밝혔습니다.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
-      "published": "2026-12-24T11:09:17+00:00"
-    },
-    {
-      "category": "FINANCIAL MARKETS",
-      "title": "UAE 인사, 트럼프 가문 추진 암호화폐 은행 지분 49% 정리",
-      "summary": "아랍에미리트(UAE) 인사가 트럼프 가문의 월드 리버티 파이낸셜 암호화폐 은행 지분 49%를 매각하기로 했습니다. 이번 매각은 미국 민주당이 해당 투자 건과 미국 정책 간 연관성에 대한 조사를 준비하는 가운데 진행되었습니다.",
+      "title": "AI 확산으로 사이버 공격 가속화",
+      "summary": "인공지능 기술이 사이버 보안 전문가들의 대응 방식을 변화시키고 있습니다. 하지만 해커들은 여전히 기존의 침투 방식을 계속 활용하고 있습니다.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "published": "2026-12-25T00:22:25+00:00"
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "published": "2026-12-25T12:00:01+00:00"
+    },
+    {
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "이란 드론과 미국 정치, 걸프국 AI 야망 시험대",
+      "summary": "전쟁 상황으로 인해 아랍에미리트 등 걸프 국가들은 신흥 AI 인프라를 방어해야 하는 과제를 안게 됐습니다. 또한 미국 기술 접근에 관한 정치적 환경 변화에도 직면해 있습니다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+      "published": "2026-12-25T15:34:32+00:00"
     },
     {
       "category": "GLOBAL ECONOMY",
-      "title": "캐나다, 사이버 공격 경고 후 현금 인출 수요 급증",
-      "summary": "캐나다 정부가 사이버 공격이나 디지털 정전에 대비해 현금을 준비하라고 권고한 이후 현금 인출 요청이 크게 늘었습니다. 일부 주민들은 온라인 금융 시스템 차단 우려로 인해 인출 과정에서 불편을 겪었습니다.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T19:16:27+00:00"
+      "title": "높은 주거 비용 영향으로 늘어나는 다세대 동거",
+      "summary": "높은 주거 비용이 원인이 되어 다세대 가구 동거 형태가 늘고 있습니다. 부모가 성인 자녀를 위한 공간을 만들거나 성인 자녀가 연로한 부모를 모시는 사례가 급증하고 있습니다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+      "published": "2026-12-25T21:05:57+00:00"
+    },
+    {
+      "category": "GLOBAL ECONOMY",
+      "title": "유럽 내 러시아 위협증가에 자체 방어 모색하는 기업들",
+      "summary": "독일에서의 공격 실패와 세르비아에서의 치명적 폭발 사건 이후 에너지, 국방, 수송 인프라에 대한 우려가 높아졌습니다. 이에 따라 유럽 기업들은 스스로를 방어하기 위한 방안을 모색하고 있습니다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+      "published": "2026-12-25T10:00:54+00:00"
+    },
+    {
+      "category": "ENERGY & COMMODITIES",
+      "title": "대규모 가스전 보유한 카타르, 미국산 가스 수입 추진",
+      "summary": "카타르는 전쟁 이전 해상 천연가스 대부분을 호르무즈 해협을 통해 운송해 왔습니다. 그러나 현재 상황 변화에 따라 미국으로부터 가스를 구매하는 전략을 취하고 있습니다.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+      "published": "2026-12-25T22:56:26+00:00"
     },
     {
       "category": "KOREA",
-      "title": "해킹 사고 잇따르며 기업 사이버보험료 수입 작년 연간치 초과",
-      "summary": "산업 전반에서 개인정보 유출과 해킹 사고가 이어짐에 따라 기업들의 사이버 위험 대응 방식이 변화하고 있습니다. 이에 따라 국내 보험사들의 사이버보험료 수입이 이미 지난해 연간 수치를 넘어섰습니다.",
+      "title": "다음 주 한국 생산·소비·투자 지표 및 올해 물가 공개 예정",
+      "summary": "다음 주에는 지난달 한국 경제의 생산, 소비, 투자 흐름을 보여주는 주요 지표가 발표됩니다. 또한 올해 전체 물가 동향도 함께 공개될 예정입니다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224157700002",
-      "published": "2026-12-24T23:05:45+00:00"
-    },
-    {
-      "category": "KOREA",
-      "title": "4대 금융지주 연말 조직개편 키워드는 '포용금융'과 'AI 보안'",
-      "summary": "KB, 신한, 하나, 우리 등 국내 4대 금융지주가 연말 조직개편을 앞두고 있습니다. 이번 개편의 핵심 화두는 취약계층을 위한 포용금융 확대와 AI 도입에 따른 보안 강화로 나타났습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224174600002",
-      "published": "2026-12-24T23:00:01+00:00"
-    },
-    {
-      "category": "KOREA",
-      "title": "서울 아파트 매매수급지수, 수요·공급 동등 수준에 근접",
-      "summary": "서울 강남 3구의 아파트 매매가격 약세가 계속되는 가운데, 서울 전체 아파트 매매수급 지표가 수요와 공급이 서로 비슷한 수준에 근접한 것으로 나타났습니다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224133300003",
-      "published": "2026-12-24T21:01:01+00:00"
+      "url": "https://www.yna.co.kr/view/AKR20261226016600002",
+      "published": "2026-12-25T23:54:16+00:00"
     },
     {
       "category": "FINANCIAL MARKETS",
-      "title": "중국 배터리 생산 회복 전망 속 리튬 관련주 반등 기대감 확산",
-      "summary": "올해 하반기 내림세를 보이던 리튬 관련 주가가 내년 반등을 모색할 것이라는 전망이 나오고 있습니다. 내년 중국 배터리 생산 회복이 반등의 원동력이 될 것으로 제시되었습니다.",
+      "title": "비트코인 매각 계획 발표 후 연이틀 상한가 기록한 상장사",
+      "summary": "코스닥 상장사 비트맥스가 비트코인 전량 매각 계획을 발표한 이후 이틀 연속 상한가를 기록했습니다. 비트코인 자산 보유(DAT) 기업으로서의 딜레마 현상이 나타나고 있습니다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224158800008",
-      "published": "2026-12-24T22:05:00+00:00"
+      "url": "https://www.yna.co.kr/view/AKR20261225000500002",
+      "published": "2026-12-26T00:00:01+00:00"
+    },
+    {
+      "category": "ENERGY & COMMODITIES",
+      "title": "주유소 기름값 32주 연속 하락…서울 휘발유 1천850원대 진입",
+      "summary": "전국 주유소 기름값이 32주 연속으로 하락세를 보였습니다. 서울 지역 평균 휘발유 가격은 1천850원대에 진입했습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225041800003",
+      "published": "2026-12-25T23:05:00+00:00"
+    },
+    {
+      "category": "FINANCIAL MARKETS",
+      "title": "올해 기업 신용등급 상향 우위 속 업종별 희비 교차",
+      "summary": "올해 국내 기업의 신용등급은 하향보다 상향이 우위를 보였습니다. 하지만 업종 및 기업별 상황에 따라 신용도 평가 결과는 희비가 엇갈렸습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225032800008",
+      "published": "2026-12-25T22:10:00+00:00"
+    },
+    {
+      "category": "FINANCIAL MARKETS",
+      "title": "순환매 장세 속에 신용융자잔고 15거래일 연속 증가",
+      "summary": "AI 관련주 투자심리 위축으로 외국인의 매도세가 이어지는 가운데 반도체 외 업종으로 순환매가 진행 중입니다. 이 가운데 신용융자잔고는 15거래일 연속 증가했습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225017700008",
+      "published": "2026-12-25T22:00:05+00:00"
+    },
+    {
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "대한항공, 29% 낮춘 운임등급 신설 및 노선 조정",
+      "summary": "통합 대한항공 출범에 따라 소비자 체감 변화가 가시화되고 있습니다. 기존보다 29% 낮춘 운임등급이 신설되었으며 중복 스케줄 축소 및 주요 노선 확대 조치가 진행됩니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224171500003",
+      "published": "2026-12-25T22:01:01+00:00"
+    },
+    {
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "신약개발 AI 시장 연 30% 성장…국내 산업 기회 요인",
+      "summary": "글로벌 신약 개발 인공지능(AI) 시장이 연평균 30% 수준으로 빠르게 성장하고 있습니다. 바이오와 AI 융합 시대가 열림에 따라 국내 관련 산업 성장의 기회가 될 것으로 평가됩니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224147700017",
+      "published": "2026-12-25T21:00:00+00:00"
+    },
+    {
+      "category": "TECHNOLOGY & INDUSTRY",
+      "title": "배달의민족, 뷰티·패션 영역까지 퀵커머스 확장",
+      "summary": "우아한형제들의 배달의민족이 음식 배달을 넘어 장보기와 화장품, 패션 등으로 배송 품목을 확대하고 있습니다. 1시간 이내 배송 서비스를 기반으로 퀵커머스 영역을 다각화하고 있습니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225023400030",
+      "published": "2026-12-25T22:00:00+00:00"
+    },
+    {
+      "category": "KOREA",
+      "title": "기보·부산시, 중소기업 자금 지원 '버드 프로그램' 도입",
+      "summary": "기술보증기금과 부산시가 지역 중소기업의 기술개발과 사업화를 지원하기 위해 지자체형 '버드 프로그램'을 도입했습니다. 동남권 최초로 시도되는 자금 지원 방식입니다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224028200051",
+      "published": "2026-12-25T23:00:20+00:00"
     }
   ],
-  "date": "2026-12-25",
-  "window_start": "2026-12-24T09:26:33.348557+00:00",
-  "window_end": "2026-12-25T01:26:33.348557+00:00"
+  "date": "2026-12-26",
+  "window_start": "2026-12-25T09:18:23.200799+00:00",
+  "window_end": "2026-12-26T01:18:23.200799+00:00"
 }
